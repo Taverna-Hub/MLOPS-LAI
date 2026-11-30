@@ -20,6 +20,7 @@ services:
     volumes:
       - ./logs:/app/logs
       - ./monitoring/generated:/app/monitoring/generated
+      - ./monitoring/av2_results:/app/monitoring/av2_results
     restart: unless-stopped
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
@@ -27,3 +28,20 @@ services:
       timeout: 5s
       retries: 3
       start_period: 20s
+
+  sic-lai-dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile.dashboard
+    container_name: sic-lai-dashboard
+    ports:
+      - "8501:8501"
+    environment:
+      SIC_LAI_API_URL: http://sic-lai-service:8000
+    volumes:
+      - ./logs:/app/logs
+      - ./monitoring:/app/monitoring
+      - ./docs:/app/docs
+    depends_on:
+      - sic-lai-service
+    restart: unless-stopped

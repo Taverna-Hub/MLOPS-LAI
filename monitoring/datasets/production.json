@@ -1,0 +1,2018 @@
+{
+  "dataset": "production",
+  "seed": 20261130,
+  "count": 120,
+  "description": "Conjunto de produção simulada com drift realista de entrada (pedidos mais longos e maior taxa de pedidos incompletos) e de saída (maior proporção de risco ALTO e INDETERMINADO). Dados 100% fictícios e anonimizados.",
+  "planned_composition": {
+    "baixo": 20,
+    "medio_inss": 26,
+    "alto": 46,
+    "abstencao": 16,
+    "modelo_remoto": 12
+  },
+  "cases": [
+    {
+      "name": "production-001",
+      "dataset": "production",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-PROD-001",
+        "data_registro": "2026-11-28T08:07:00-03:00",
+        "orgao_destinatario": "Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (INEP)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Fluxo de homologação de equipamentos e ensaios laboratoriais",
+        "detalhamento_solicitacao": "Solicito descrição circunstanciada de todo o percurso administrativo necessário para análise de conformidade de equipamentos importados com certificação estrangeira, especificando como ocorre o reconhecimento de ensaios realizados fora do país, quais unidades internas emitem manifestação e quais fatores costumam prolongar a tramitação. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas."
+      }
+    },
+    {
+      "name": "production-002",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-002",
+        "data_registro": "2026-11-28T08:14:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sul",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Estatísticas de agendamento de perícia médica",
+        "detalhamento_solicitacao": "Solicito as estatísticas consolidadas dos últimos 6 meses sobre o tempo médio de espera para agendamento de perícia médica nas agências de abrangência regional. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-003",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-003",
+        "data_registro": "2026-11-28T08:25:00-03:00",
+        "orgao_destinatario": "Ministério da Fazenda",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Dados brutos de aquisição de insumos hospitalares",
+        "detalhamento_solicitacao": "Solicito dados brutos e histórico completo de compras emergenciais, incluindo todas as notas fiscais liquidadas e respectivos termos aditivos nos anos de 2020 a 2024. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-004",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-004",
+        "data_registro": "2026-11-28T08:29:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Telecomunicações (ANATEL)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Link público de portaria institucional",
+        "detalhamento_solicitacao": "Gostaria de obter o link público no portal da transparência referente à portaria que organiza o horário de atendimento presencial da unidade. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes."
+      }
+    },
+    {
+      "name": "production-005",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-005",
+        "data_registro": "2026-11-28T08:36:00-03:00",
+        "orgao_destinatario": "Fundo Nacional de Desenvolvimento da Educação (FNDE)",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Compilação de relatórios de auditoria interna",
+        "detalhamento_solicitacao": "Requeiro a compilação integral dos relatórios de auditoria e tabelas orçamentárias de execução de convênios firmados no histórico completo dos últimos cinco exercícios. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-006",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-006",
+        "data_registro": "2026-11-28T08:46:00-03:00",
+        "orgao_destinatario": "Instituto Nacional do Seguro Social (INSS)",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Estatísticas de agendamento de perícia médica",
+        "detalhamento_solicitacao": "Solicito as estatísticas consolidadas dos últimos 6 meses sobre o tempo médio de espera para agendamento de perícia médica nas agências de abrangência regional. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-007",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-007",
+        "data_registro": "2026-11-28T08:54:00-03:00",
+        "orgao_destinatario": "Instituto Nacional do Seguro Social (INSS)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tabela consolidada de atendimentos presenciais",
+        "detalhamento_solicitacao": "Peço tabela consolidada com o quantitativo mensal de atendimentos presenciais e remotos realizados pela unidade regional no semestre anterior. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração."
+      }
+    },
+    {
+      "name": "production-008",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-008",
+        "data_registro": "2026-11-28T08:58:00-03:00",
+        "orgao_destinatario": "Ministério dos Transportes",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tabelas orçamentárias e prestação de contas detalhada",
+        "detalhamento_solicitacao": "Peço a extração de tabelas orçamentárias detalhadas por rubrica, acompanhadas da compilação de relatórios de auditoria e justificativas técnicas de remanejamento. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração."
+      }
+    },
+    {
+      "name": "production-009",
+      "dataset": "production",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-PROD-009",
+        "data_registro": "2026-11-28T09:08:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Saúde Suplementar (ANS)",
+        "origem_solicitacao": "Telefone",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Sem assunto",
+        "detalhamento_solicitacao": ""
+      }
+    },
+    {
+      "name": "production-010",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-010",
+        "data_registro": "2026-11-28T09:10:00-03:00",
+        "orgao_destinatario": "Ministério dos Transportes",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Compilação de relatórios de auditoria interna",
+        "detalhamento_solicitacao": "Requeiro a compilação integral dos relatórios de auditoria e tabelas orçamentárias de execução de convênios firmados no histórico completo dos últimos cinco exercícios. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração."
+      }
+    },
+    {
+      "name": "production-011",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-011",
+        "data_registro": "2026-11-28T09:20:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Nordeste",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tempo médio de análise de requerimentos",
+        "detalhamento_solicitacao": "Solicito informação sobre o tempo médio de análise administrativa de requerimentos protocolados nos últimos 6 meses, agrupado por tipo de serviço. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-012",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-012",
+        "data_registro": "2026-11-28T09:29:00-03:00",
+        "orgao_destinatario": "Ministério da Educação",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Consulta a documentos de transparência ativa",
+        "detalhamento_solicitacao": "Solicito indicação do endereço no portal da transparência onde constam as portarias de nomeação de comissão técnica publicadas no último trimestre. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes."
+      }
+    },
+    {
+      "name": "production-013",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-013",
+        "data_registro": "2026-11-28T09:33:00-03:00",
+        "orgao_destinatario": "Universidade Federal de Exemplo (UFEX)",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Cópia de edital de seleção pública",
+        "detalhamento_solicitacao": "Solicito acesso ao edital vigente de seleção simplificada e eventuais retificações disponibilizadas em publicação regular no sítio eletrônico oficial. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-014",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-014",
+        "data_registro": "2026-11-28T09:38:00-03:00",
+        "orgao_destinatario": "Ministério dos Transportes",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Compilação de relatórios de auditoria interna",
+        "detalhamento_solicitacao": "Requeiro a compilação integral dos relatórios de auditoria e tabelas orçamentárias de execução de convênios firmados no histórico completo dos últimos cinco exercícios. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-015",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-015",
+        "data_registro": "2026-11-28T09:45:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sul",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Tempo médio de análise de requerimentos",
+        "detalhamento_solicitacao": "Solicito informação sobre o tempo médio de análise administrativa de requerimentos protocolados nos últimos 6 meses, agrupado por tipo de serviço. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-016",
+      "dataset": "production",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-PROD-016",
+        "data_registro": "2026-11-28T09:56:00-03:00",
+        "orgao_destinatario": "Correios",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Pedido incompleto",
+        "detalhamento_solicitacao": "Ver",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-017",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-017",
+        "data_registro": "2026-11-28T10:00:00-03:00",
+        "orgao_destinatario": "Ministério da Fazenda",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Tabelas orçamentárias e prestação de contas detalhada",
+        "detalhamento_solicitacao": "Peço a extração de tabelas orçamentárias detalhadas por rubrica, acompanhadas da compilação de relatórios de auditoria e justificativas técnicas de remanejamento. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-018",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-018",
+        "data_registro": "2026-11-28T10:08:00-03:00",
+        "orgao_destinatario": "Ministério da Educação",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Link público de portaria institucional",
+        "detalhamento_solicitacao": "Gostaria de obter o link público no portal da transparência referente à portaria que organiza o horário de atendimento presencial da unidade. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-019",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-019",
+        "data_registro": "2026-11-28T10:17:00-03:00",
+        "orgao_destinatario": "Ministério do Desenvolvimento Social",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Microdados de contratos e despesas públicas",
+        "detalhamento_solicitacao": "Solicito microdados completos de todas as notas fiscais, termos aditivos e empenhos executados nos anos de 2020 a 2024, em formato descompactado para conferência. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-020",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-020",
+        "data_registro": "2026-11-28T10:24:00-03:00",
+        "orgao_destinatario": "Departamento Nacional de Infraestrutura de Transportes (DNIT)",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Microdados de contratos e despesas públicas",
+        "detalhamento_solicitacao": "Solicito microdados completos de todas as notas fiscais, termos aditivos e empenhos executados nos anos de 2020 a 2024, em formato descompactado para conferência. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente."
+      }
+    },
+    {
+      "name": "production-021",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-021",
+        "data_registro": "2026-11-28T10:32:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sudeste",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Fluxo operacional de atendimento ao segurado",
+        "detalhamento_solicitacao": "Gostaria de saber quais etapas compõem o fluxo interno de triagem de exigências documentais e o prazo médio observado pela gerência executiva regional. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-022",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-022",
+        "data_registro": "2026-11-28T10:36:00-03:00",
+        "orgao_destinatario": "Ministério dos Transportes",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Compilação de relatórios de auditoria interna",
+        "detalhamento_solicitacao": "Requeiro a compilação integral dos relatórios de auditoria e tabelas orçamentárias de execução de convênios firmados no histórico completo dos últimos cinco exercícios. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-023",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-023",
+        "data_registro": "2026-11-28T10:41:00-03:00",
+        "orgao_destinatario": "Ministério da Fazenda",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Dados brutos de aquisição de insumos hospitalares",
+        "detalhamento_solicitacao": "Solicito dados brutos e histórico completo de compras emergenciais, incluindo todas as notas fiscais liquidadas e respectivos termos aditivos nos anos de 2020 a 2024. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-024",
+      "dataset": "production",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-PROD-024",
+        "data_registro": "2026-11-28T10:51:00-03:00",
+        "orgao_destinatario": "Correios",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Pedido incompleto",
+        "detalhamento_solicitacao": "Info",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-025",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-025",
+        "data_registro": "2026-11-28T11:00:00-03:00",
+        "orgao_destinatario": "Instituto Nacional do Seguro Social (INSS)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Fluxo operacional de atendimento ao segurado",
+        "detalhamento_solicitacao": "Gostaria de saber quais etapas compõem o fluxo interno de triagem de exigências documentais e o prazo médio observado pela gerência executiva regional. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-026",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-026",
+        "data_registro": "2026-11-28T11:06:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sudeste",
+        "origem_solicitacao": "Telefone",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Estatísticas de agendamento de perícia médica",
+        "detalhamento_solicitacao": "Solicito as estatísticas consolidadas dos últimos 6 meses sobre o tempo médio de espera para agendamento de perícia médica nas agências de abrangência regional. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-027",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-027",
+        "data_registro": "2026-11-28T11:11:00-03:00",
+        "orgao_destinatario": "Ministério da Saúde",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Microdados de contratos e despesas públicas",
+        "detalhamento_solicitacao": "Solicito microdados completos de todas as notas fiscais, termos aditivos e empenhos executados nos anos de 2020 a 2024, em formato descompactado para conferência. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-028",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-028",
+        "data_registro": "2026-11-28T11:19:00-03:00",
+        "orgao_destinatario": "Instituto Nacional do Seguro Social (INSS)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Tabela consolidada de atendimentos presenciais",
+        "detalhamento_solicitacao": "Peço tabela consolidada com o quantitativo mensal de atendimentos presenciais e remotos realizados pela unidade regional no semestre anterior. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-029",
+      "dataset": "production",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-PROD-029",
+        "data_registro": "2026-11-28T11:25:00-03:00",
+        "orgao_destinatario": "Correios",
+        "origem_solicitacao": "Telefone",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Pedido incompleto",
+        "detalhamento_solicitacao": "?"
+      }
+    },
+    {
+      "name": "production-030",
+      "dataset": "production",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-PROD-030",
+        "data_registro": "2026-11-28T11:31:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Vigilância Sanitária (ANVISA)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Rastreabilidade de inspeções sanitárias em múltiplas unidades federativas",
+        "detalhamento_solicitacao": "Gostaria de obter explicação detalhada sobre como o órgão consolida resultados de inspeções conduzidas em parceria com vigilâncias locais quando há divergência de enquadramento técnico entre equipes de campo e áreas centrais, incluindo o fluxo de revisão de pareceres, o registro de pendências abertas e os critérios de escalonamento para comitês temáticos especializados. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente."
+      }
+    },
+    {
+      "name": "production-031",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-031",
+        "data_registro": "2026-11-28T11:38:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sul",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Estatísticas de agendamento de perícia médica",
+        "detalhamento_solicitacao": "Solicito as estatísticas consolidadas dos últimos 6 meses sobre o tempo médio de espera para agendamento de perícia médica nas agências de abrangência regional. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-032",
+      "dataset": "production",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-PROD-032",
+        "data_registro": "2026-11-28T11:47:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Aviação Civil (ANAC)",
+        "origem_solicitacao": "Telefone",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Critérios técnicos de avaliação de segurança operacional em concessões",
+        "detalhamento_solicitacao": "Peço esclarecimentos aprofundados acerca da metodologia empregada para avaliar planos de mitigação apresentados por operadores regulados após ocorrências recorrentes, descrevendo as etapas de verificação em campo, os indicadores internos utilizados pela área finalística para acompanhar ações corretivas e o papel das câmaras técnicas. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração."
+      }
+    },
+    {
+      "name": "production-033",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-033",
+        "data_registro": "2026-11-28T11:51:00-03:00",
+        "orgao_destinatario": "Fundo Nacional de Desenvolvimento da Educação (FNDE)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Dados brutos de aquisição de insumos hospitalares",
+        "detalhamento_solicitacao": "Solicito dados brutos e histórico completo de compras emergenciais, incluindo todas as notas fiscais liquidadas e respectivos termos aditivos nos anos de 2020 a 2024. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-034",
+      "dataset": "production",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-PROD-034",
+        "data_registro": "2026-11-28T12:03:00-03:00",
+        "orgao_destinatario": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Integração intersetorial em processos de licenciamento complexo",
+        "detalhamento_solicitacao": "Solicito detalhamento completo do fluxo de coordenação entre as diretorias técnicas envolvidas na análise de processos de licenciamento que demandam parecer conjunto de mais de uma superintendência estadual, indicando como são tratados pedidos de complementação documental, quais marcos internos controlam o andamento e de que maneira a ouvidoria acompanha situações com prorrogação de prazo em projetos de grande porte. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes."
+      }
+    },
+    {
+      "name": "production-035",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-035",
+        "data_registro": "2026-11-28T12:10:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sul",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Fluxo operacional de atendimento ao segurado",
+        "detalhamento_solicitacao": "Gostaria de saber quais etapas compõem o fluxo interno de triagem de exigências documentais e o prazo médio observado pela gerência executiva regional. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-036",
+      "dataset": "production",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-PROD-036",
+        "data_registro": "2026-11-28T12:17:00-03:00",
+        "orgao_destinatario": "Comissão de Valores Mobiliários (CVM)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Critérios técnicos de avaliação de segurança operacional em concessões",
+        "detalhamento_solicitacao": "Peço esclarecimentos aprofundados acerca da metodologia empregada para avaliar planos de mitigação apresentados por operadores regulados após ocorrências recorrentes, descrevendo as etapas de verificação em campo, os indicadores internos utilizados pela área finalística para acompanhar ações corretivas e o papel das câmaras técnicas. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-037",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-037",
+        "data_registro": "2026-11-28T12:19:00-03:00",
+        "orgao_destinatario": "Ministério dos Transportes",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Dados brutos de aquisição de insumos hospitalares",
+        "detalhamento_solicitacao": "Solicito dados brutos e histórico completo de compras emergenciais, incluindo todas as notas fiscais liquidadas e respectivos termos aditivos nos anos de 2020 a 2024. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-038",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-038",
+        "data_registro": "2026-11-28T12:31:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Nordeste",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Tabela consolidada de atendimentos presenciais",
+        "detalhamento_solicitacao": "Peço tabela consolidada com o quantitativo mensal de atendimentos presenciais e remotos realizados pela unidade regional no semestre anterior. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-039",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-039",
+        "data_registro": "2026-11-28T12:36:00-03:00",
+        "orgao_destinatario": "Ministério da Gestão e da Inovação em Serviços Públicos",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Resolução normativa de governança",
+        "detalhamento_solicitacao": "Peço a íntegra em cópia em PDF da resolução mais recente que define o regimento interno do conselho deliberativo do órgão. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-040",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-040",
+        "data_registro": "2026-11-28T12:45:00-03:00",
+        "orgao_destinatario": "Controladoria-Geral da União (CGU)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Cópia de edital de seleção pública",
+        "detalhamento_solicitacao": "Solicito acesso ao edital vigente de seleção simplificada e eventuais retificações disponibilizadas em publicação regular no sítio eletrônico oficial. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração."
+      }
+    },
+    {
+      "name": "production-041",
+      "dataset": "production",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-PROD-041",
+        "data_registro": "2026-11-28T12:48:00-03:00",
+        "orgao_destinatario": "Ministério da Justiça e Segurança Pública",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Pedido incompleto",
+        "detalhamento_solicitacao": "Oi",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-042",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-042",
+        "data_registro": "2026-11-28T12:56:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sudeste",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Tempo médio de análise de requerimentos",
+        "detalhamento_solicitacao": "Solicito informação sobre o tempo médio de análise administrativa de requerimentos protocolados nos últimos 6 meses, agrupado por tipo de serviço. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-043",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-043",
+        "data_registro": "2026-11-28T13:03:00-03:00",
+        "orgao_destinatario": "Departamento Nacional de Infraestrutura de Transportes (DNIT)",
+        "origem_solicitacao": "Telefone",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Microdados de contratos e despesas públicas",
+        "detalhamento_solicitacao": "Solicito microdados completos de todas as notas fiscais, termos aditivos e empenhos executados nos anos de 2020 a 2024, em formato descompactado para conferência. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-044",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-044",
+        "data_registro": "2026-11-28T13:10:00-03:00",
+        "orgao_destinatario": "Instituto Nacional do Seguro Social (INSS)",
+        "origem_solicitacao": "Telefone",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Fluxo operacional de atendimento ao segurado",
+        "detalhamento_solicitacao": "Gostaria de saber quais etapas compõem o fluxo interno de triagem de exigências documentais e o prazo médio observado pela gerência executiva regional. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional."
+      }
+    },
+    {
+      "name": "production-045",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-045",
+        "data_registro": "2026-11-28T13:18:00-03:00",
+        "orgao_destinatario": "Departamento Nacional de Infraestrutura de Transportes (DNIT)",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Microdados de contratos e despesas públicas",
+        "detalhamento_solicitacao": "Solicito microdados completos de todas as notas fiscais, termos aditivos e empenhos executados nos anos de 2020 a 2024, em formato descompactado para conferência. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-046",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-046",
+        "data_registro": "2026-11-28T13:22:00-03:00",
+        "orgao_destinatario": "Ministério da Fazenda",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Compilação de relatórios de auditoria interna",
+        "detalhamento_solicitacao": "Requeiro a compilação integral dos relatórios de auditoria e tabelas orçamentárias de execução de convênios firmados no histórico completo dos últimos cinco exercícios. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-047",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-047",
+        "data_registro": "2026-11-28T13:34:00-03:00",
+        "orgao_destinatario": "Ministério do Desenvolvimento Social",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Microdados de contratos e despesas públicas",
+        "detalhamento_solicitacao": "Solicito microdados completos de todas as notas fiscais, termos aditivos e empenhos executados nos anos de 2020 a 2024, em formato descompactado para conferência. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente."
+      }
+    },
+    {
+      "name": "production-048",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-048",
+        "data_registro": "2026-11-28T13:39:00-03:00",
+        "orgao_destinatario": "Fundo Nacional de Desenvolvimento da Educação (FNDE)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tabelas orçamentárias e prestação de contas detalhada",
+        "detalhamento_solicitacao": "Peço a extração de tabelas orçamentárias detalhadas por rubrica, acompanhadas da compilação de relatórios de auditoria e justificativas técnicas de remanejamento. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas."
+      }
+    },
+    {
+      "name": "production-049",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-049",
+        "data_registro": "2026-11-28T13:47:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Nordeste",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Estatísticas de agendamento de perícia médica",
+        "detalhamento_solicitacao": "Solicito as estatísticas consolidadas dos últimos 6 meses sobre o tempo médio de espera para agendamento de perícia médica nas agências de abrangência regional. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-050",
+      "dataset": "production",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-PROD-050",
+        "data_registro": "2026-11-28T13:51:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Águas e Saneamento Básico (ANA)",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Rastreabilidade de inspeções sanitárias em múltiplas unidades federativas",
+        "detalhamento_solicitacao": "Gostaria de obter explicação detalhada sobre como o órgão consolida resultados de inspeções conduzidas em parceria com vigilâncias locais quando há divergência de enquadramento técnico entre equipes de campo e áreas centrais, incluindo o fluxo de revisão de pareceres, o registro de pendências abertas e os critérios de escalonamento para comitês temáticos especializados. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional."
+      }
+    },
+    {
+      "name": "production-051",
+      "dataset": "production",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-PROD-051",
+        "data_registro": "2026-11-28T13:59:00-03:00",
+        "orgao_destinatario": "",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Pedido incompleto",
+        "detalhamento_solicitacao": "Solicito informações gerais sobre atendimento ao público.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-052",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-052",
+        "data_registro": "2026-11-28T14:08:00-03:00",
+        "orgao_destinatario": "Ministério da Saúde",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Dados brutos de aquisição de insumos hospitalares",
+        "detalhamento_solicitacao": "Solicito dados brutos e histórico completo de compras emergenciais, incluindo todas as notas fiscais liquidadas e respectivos termos aditivos nos anos de 2020 a 2024. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-053",
+      "dataset": "production",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-PROD-053",
+        "data_registro": "2026-11-28T14:13:00-03:00",
+        "orgao_destinatario": "Ministério da Justiça e Segurança Pública",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Sem assunto",
+        "detalhamento_solicitacao": "",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-054",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-054",
+        "data_registro": "2026-11-28T14:18:00-03:00",
+        "orgao_destinatario": "Ministério do Desenvolvimento Social",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Compilação de relatórios de auditoria interna",
+        "detalhamento_solicitacao": "Requeiro a compilação integral dos relatórios de auditoria e tabelas orçamentárias de execução de convênios firmados no histórico completo dos últimos cinco exercícios. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-055",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-055",
+        "data_registro": "2026-11-28T14:27:00-03:00",
+        "orgao_destinatario": "Controladoria-Geral da União (CGU)",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Consulta a documentos de transparência ativa",
+        "detalhamento_solicitacao": "Solicito indicação do endereço no portal da transparência onde constam as portarias de nomeação de comissão técnica publicadas no último trimestre. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-056",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-056",
+        "data_registro": "2026-11-28T14:36:00-03:00",
+        "orgao_destinatario": "Ministério da Gestão e da Inovação em Serviços Públicos",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Calendário acadêmico vigente",
+        "detalhamento_solicitacao": "Solicito cópia em PDF do calendário acadêmico aprovado para o semestre letivo atual, indicando as datas de matrícula, recesso e encerramento de período. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-057",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-057",
+        "data_registro": "2026-11-28T14:39:00-03:00",
+        "orgao_destinatario": "Ministério da Fazenda",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Dados brutos de aquisição de insumos hospitalares",
+        "detalhamento_solicitacao": "Solicito dados brutos e histórico completo de compras emergenciais, incluindo todas as notas fiscais liquidadas e respectivos termos aditivos nos anos de 2020 a 2024. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-058",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-058",
+        "data_registro": "2026-11-28T14:48:00-03:00",
+        "orgao_destinatario": "Ministério da Saúde",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Compilação de relatórios de auditoria interna",
+        "detalhamento_solicitacao": "Requeiro a compilação integral dos relatórios de auditoria e tabelas orçamentárias de execução de convênios firmados no histórico completo dos últimos cinco exercícios. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-059",
+      "dataset": "production",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-PROD-059",
+        "data_registro": "2026-11-28T14:54:00-03:00",
+        "orgao_destinatario": "Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Fluxo de homologação de equipamentos e ensaios laboratoriais",
+        "detalhamento_solicitacao": "Solicito descrição circunstanciada de todo o percurso administrativo necessário para análise de conformidade de equipamentos importados com certificação estrangeira, especificando como ocorre o reconhecimento de ensaios realizados fora do país, quais unidades internas emitem manifestação e quais fatores costumam prolongar a tramitação. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-060",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-060",
+        "data_registro": "2026-11-28T15:02:00-03:00",
+        "orgao_destinatario": "Controladoria-Geral da União (CGU)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Resolução normativa de governança",
+        "detalhamento_solicitacao": "Peço a íntegra em cópia em PDF da resolução mais recente que define o regimento interno do conselho deliberativo do órgão. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional."
+      }
+    },
+    {
+      "name": "production-061",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-061",
+        "data_registro": "2026-11-28T15:08:00-03:00",
+        "orgao_destinatario": "Ministério dos Transportes",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Microdados de contratos e despesas públicas",
+        "detalhamento_solicitacao": "Solicito microdados completos de todas as notas fiscais, termos aditivos e empenhos executados nos anos de 2020 a 2024, em formato descompactado para conferência. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-062",
+      "dataset": "production",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-PROD-062",
+        "data_registro": "2026-11-28T15:18:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Saúde Suplementar (ANS)",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Pedido incompleto",
+        "detalhamento_solicitacao": "Oi",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-063",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-063",
+        "data_registro": "2026-11-28T15:22:00-03:00",
+        "orgao_destinatario": "Ministério dos Transportes",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Compilação de relatórios de auditoria interna",
+        "detalhamento_solicitacao": "Requeiro a compilação integral dos relatórios de auditoria e tabelas orçamentárias de execução de convênios firmados no histórico completo dos últimos cinco exercícios. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional."
+      }
+    },
+    {
+      "name": "production-064",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-064",
+        "data_registro": "2026-11-28T15:32:00-03:00",
+        "orgao_destinatario": "Fundo Nacional de Desenvolvimento da Educação (FNDE)",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Dados brutos de aquisição de insumos hospitalares",
+        "detalhamento_solicitacao": "Solicito dados brutos e histórico completo de compras emergenciais, incluindo todas as notas fiscais liquidadas e respectivos termos aditivos nos anos de 2020 a 2024. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-065",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-065",
+        "data_registro": "2026-11-28T15:40:00-03:00",
+        "orgao_destinatario": "Ministério da Fazenda",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Tabelas orçamentárias e prestação de contas detalhada",
+        "detalhamento_solicitacao": "Peço a extração de tabelas orçamentárias detalhadas por rubrica, acompanhadas da compilação de relatórios de auditoria e justificativas técnicas de remanejamento. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-066",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-066",
+        "data_registro": "2026-11-28T15:44:00-03:00",
+        "orgao_destinatario": "Departamento Nacional de Infraestrutura de Transportes (DNIT)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Compilação de relatórios de auditoria interna",
+        "detalhamento_solicitacao": "Requeiro a compilação integral dos relatórios de auditoria e tabelas orçamentárias de execução de convênios firmados no histórico completo dos últimos cinco exercícios. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-067",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-067",
+        "data_registro": "2026-11-28T15:53:00-03:00",
+        "orgao_destinatario": "Instituto Nacional do Seguro Social (INSS)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Tabela consolidada de atendimentos presenciais",
+        "detalhamento_solicitacao": "Peço tabela consolidada com o quantitativo mensal de atendimentos presenciais e remotos realizados pela unidade regional no semestre anterior. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-068",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-068",
+        "data_registro": "2026-11-28T16:00:00-03:00",
+        "orgao_destinatario": "Ministério da Saúde",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Tabelas orçamentárias e prestação de contas detalhada",
+        "detalhamento_solicitacao": "Peço a extração de tabelas orçamentárias detalhadas por rubrica, acompanhadas da compilação de relatórios de auditoria e justificativas técnicas de remanejamento. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração."
+      }
+    },
+    {
+      "name": "production-069",
+      "dataset": "production",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-PROD-069",
+        "data_registro": "2026-11-28T16:04:00-03:00",
+        "orgao_destinatario": "Ministério do Trabalho e Emprego",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Pedido incompleto",
+        "detalhamento_solicitacao": "Oi",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-070",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-070",
+        "data_registro": "2026-11-28T16:11:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Telecomunicações (ANATEL)",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Link público de portaria institucional",
+        "detalhamento_solicitacao": "Gostaria de obter o link público no portal da transparência referente à portaria que organiza o horário de atendimento presencial da unidade. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração."
+      }
+    },
+    {
+      "name": "production-071",
+      "dataset": "production",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-PROD-071",
+        "data_registro": "2026-11-28T16:21:00-03:00",
+        "orgao_destinatario": "Banco do Brasil",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Pedido incompleto",
+        "detalhamento_solicitacao": "Doc"
+      }
+    },
+    {
+      "name": "production-072",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-072",
+        "data_registro": "2026-11-28T16:28:00-03:00",
+        "orgao_destinatario": "Ministério da Fazenda",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Dados brutos de aquisição de insumos hospitalares",
+        "detalhamento_solicitacao": "Solicito dados brutos e histórico completo de compras emergenciais, incluindo todas as notas fiscais liquidadas e respectivos termos aditivos nos anos de 2020 a 2024. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-073",
+      "dataset": "production",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-PROD-073",
+        "data_registro": "2026-11-28T16:34:00-03:00",
+        "orgao_destinatario": "Banco Central do Brasil (BCB)",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Supervisão prudencial e tratamento de consultas de mercado",
+        "detalhamento_solicitacao": "Solicito explicação abrangente sobre o procedimento interno utilizado para triagem e distribuição de consultas técnicas encaminhadas por agentes regulados sobre interpretação de obrigações de prestação de informações periódicas, detalhando instâncias de revisão jurídica e critérios para publicação de orientações gerais ao mercado. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes."
+      }
+    },
+    {
+      "name": "production-074",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-074",
+        "data_registro": "2026-11-28T16:38:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Nordeste",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tabela consolidada de atendimentos presenciais",
+        "detalhamento_solicitacao": "Peço tabela consolidada com o quantitativo mensal de atendimentos presenciais e remotos realizados pela unidade regional no semestre anterior. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes."
+      }
+    },
+    {
+      "name": "production-075",
+      "dataset": "production",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-PROD-075",
+        "data_registro": "2026-11-28T16:46:00-03:00",
+        "orgao_destinatario": "Ministério da Justiça e Segurança Pública",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Pedido incompleto",
+        "detalhamento_solicitacao": "Dado",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-076",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-076",
+        "data_registro": "2026-11-28T16:55:00-03:00",
+        "orgao_destinatario": "Departamento Nacional de Infraestrutura de Transportes (DNIT)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Compilação de relatórios de auditoria interna",
+        "detalhamento_solicitacao": "Requeiro a compilação integral dos relatórios de auditoria e tabelas orçamentárias de execução de convênios firmados no histórico completo dos últimos cinco exercícios. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-077",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-077",
+        "data_registro": "2026-11-28T17:01:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sul",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tempo médio de análise de requerimentos",
+        "detalhamento_solicitacao": "Solicito informação sobre o tempo médio de análise administrativa de requerimentos protocolados nos últimos 6 meses, agrupado por tipo de serviço. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-078",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-078",
+        "data_registro": "2026-11-28T17:06:00-03:00",
+        "orgao_destinatario": "Fundo Nacional de Desenvolvimento da Educação (FNDE)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Correspondência",
+        "resumo_solicitacao": "Microdados de contratos e despesas públicas",
+        "detalhamento_solicitacao": "Solicito microdados completos de todas as notas fiscais, termos aditivos e empenhos executados nos anos de 2020 a 2024, em formato descompactado para conferência. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração."
+      }
+    },
+    {
+      "name": "production-079",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-079",
+        "data_registro": "2026-11-28T17:17:00-03:00",
+        "orgao_destinatario": "Ministério do Desenvolvimento Social",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Microdados de contratos e despesas públicas",
+        "detalhamento_solicitacao": "Solicito microdados completos de todas as notas fiscais, termos aditivos e empenhos executados nos anos de 2020 a 2024, em formato descompactado para conferência. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional."
+      }
+    },
+    {
+      "name": "production-080",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-080",
+        "data_registro": "2026-11-28T17:23:00-03:00",
+        "orgao_destinatario": "Controladoria-Geral da União (CGU)",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Cópia de edital de seleção pública",
+        "detalhamento_solicitacao": "Solicito acesso ao edital vigente de seleção simplificada e eventuais retificações disponibilizadas em publicação regular no sítio eletrônico oficial. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-081",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-081",
+        "data_registro": "2026-11-28T17:32:00-03:00",
+        "orgao_destinatario": "Ministério do Desenvolvimento Social",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Microdados de contratos e despesas públicas",
+        "detalhamento_solicitacao": "Solicito microdados completos de todas as notas fiscais, termos aditivos e empenhos executados nos anos de 2020 a 2024, em formato descompactado para conferência. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente."
+      }
+    },
+    {
+      "name": "production-082",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-082",
+        "data_registro": "2026-11-28T17:38:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sul",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Fluxo operacional de atendimento ao segurado",
+        "detalhamento_solicitacao": "Gostaria de saber quais etapas compõem o fluxo interno de triagem de exigências documentais e o prazo médio observado pela gerência executiva regional. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-083",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-083",
+        "data_registro": "2026-11-28T17:44:00-03:00",
+        "orgao_destinatario": "Departamento Nacional de Infraestrutura de Transportes (DNIT)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tabelas orçamentárias e prestação de contas detalhada",
+        "detalhamento_solicitacao": "Peço a extração de tabelas orçamentárias detalhadas por rubrica, acompanhadas da compilação de relatórios de auditoria e justificativas técnicas de remanejamento. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes."
+      }
+    },
+    {
+      "name": "production-084",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-084",
+        "data_registro": "2026-11-28T17:51:00-03:00",
+        "orgao_destinatario": "Instituto Nacional do Seguro Social (INSS)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Estatísticas de agendamento de perícia médica",
+        "detalhamento_solicitacao": "Solicito as estatísticas consolidadas dos últimos 6 meses sobre o tempo médio de espera para agendamento de perícia médica nas agências de abrangência regional. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-085",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-085",
+        "data_registro": "2026-11-28T17:56:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sudeste",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Fluxo operacional de atendimento ao segurado",
+        "detalhamento_solicitacao": "Gostaria de saber quais etapas compõem o fluxo interno de triagem de exigências documentais e o prazo médio observado pela gerência executiva regional. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-086",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-086",
+        "data_registro": "2026-11-28T18:02:00-03:00",
+        "orgao_destinatario": "Instituto Nacional do Seguro Social (INSS)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tempo médio de análise de requerimentos",
+        "detalhamento_solicitacao": "Solicito informação sobre o tempo médio de análise administrativa de requerimentos protocolados nos últimos 6 meses, agrupado por tipo de serviço. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração."
+      }
+    },
+    {
+      "name": "production-087",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-087",
+        "data_registro": "2026-11-28T18:09:00-03:00",
+        "orgao_destinatario": "Ministério do Desenvolvimento Social",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tabelas orçamentárias e prestação de contas detalhada",
+        "detalhamento_solicitacao": "Peço a extração de tabelas orçamentárias detalhadas por rubrica, acompanhadas da compilação de relatórios de auditoria e justificativas técnicas de remanejamento. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-088",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-088",
+        "data_registro": "2026-11-28T18:17:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Nordeste",
+        "origem_solicitacao": "Telefone",
+        "forma_resposta": "Correspondência",
+        "resumo_solicitacao": "Estatísticas de agendamento de perícia médica",
+        "detalhamento_solicitacao": "Solicito as estatísticas consolidadas dos últimos 6 meses sobre o tempo médio de espera para agendamento de perícia médica nas agências de abrangência regional. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-089",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-089",
+        "data_registro": "2026-11-28T18:26:00-03:00",
+        "orgao_destinatario": "Ministério da Saúde",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Tabelas orçamentárias e prestação de contas detalhada",
+        "detalhamento_solicitacao": "Peço a extração de tabelas orçamentárias detalhadas por rubrica, acompanhadas da compilação de relatórios de auditoria e justificativas técnicas de remanejamento. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-090",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-090",
+        "data_registro": "2026-11-28T18:30:00-03:00",
+        "orgao_destinatario": "Ministério da Saúde",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Compilação de relatórios de auditoria interna",
+        "detalhamento_solicitacao": "Requeiro a compilação integral dos relatórios de auditoria e tabelas orçamentárias de execução de convênios firmados no histórico completo dos últimos cinco exercícios. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-091",
+      "dataset": "production",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-PROD-091",
+        "data_registro": "2026-11-28T18:40:00-03:00",
+        "orgao_destinatario": "Banco do Brasil",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Pedido incompleto",
+        "detalhamento_solicitacao": "?"
+      }
+    },
+    {
+      "name": "production-092",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-092",
+        "data_registro": "2026-11-28T18:48:00-03:00",
+        "orgao_destinatario": "Ministério da Saúde",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Compilação de relatórios de auditoria interna",
+        "detalhamento_solicitacao": "Requeiro a compilação integral dos relatórios de auditoria e tabelas orçamentárias de execução de convênios firmados no histórico completo dos últimos cinco exercícios. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-093",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-093",
+        "data_registro": "2026-11-28T18:54:00-03:00",
+        "orgao_destinatario": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Cópia de edital de seleção pública",
+        "detalhamento_solicitacao": "Solicito acesso ao edital vigente de seleção simplificada e eventuais retificações disponibilizadas em publicação regular no sítio eletrônico oficial. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração."
+      }
+    },
+    {
+      "name": "production-094",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-094",
+        "data_registro": "2026-11-28T18:59:00-03:00",
+        "orgao_destinatario": "Ministério da Saúde",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Microdados de contratos e despesas públicas",
+        "detalhamento_solicitacao": "Solicito microdados completos de todas as notas fiscais, termos aditivos e empenhos executados nos anos de 2020 a 2024, em formato descompactado para conferência. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-095",
+      "dataset": "production",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-PROD-095",
+        "data_registro": "2026-11-28T19:06:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Transportes Terrestres (ANTT)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Acompanhamento de planos de manejo e consulta a comunidades locais",
+        "detalhamento_solicitacao": "Requeiro esclarecimentos detalhados sobre as etapas de elaboração, revisão técnica e aprovação de planos de manejo em áreas protegidas quando há necessidade de articulação com conselhos consultivos e órgãos parceiros, indicando prazos internos de referência e mecanismos de registro de manifestações recebidas durante o processo. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-096",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-096",
+        "data_registro": "2026-11-28T19:12:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Nordeste",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tempo médio de análise de requerimentos",
+        "detalhamento_solicitacao": "Solicito informação sobre o tempo médio de análise administrativa de requerimentos protocolados nos últimos 6 meses, agrupado por tipo de serviço. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-097",
+      "dataset": "production",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-PROD-097",
+        "data_registro": "2026-11-28T19:23:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Saúde Suplementar (ANS)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Pedido incompleto",
+        "detalhamento_solicitacao": "Ver"
+      }
+    },
+    {
+      "name": "production-098",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-098",
+        "data_registro": "2026-11-28T19:27:00-03:00",
+        "orgao_destinatario": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Correspondência",
+        "resumo_solicitacao": "Consulta a documentos de transparência ativa",
+        "detalhamento_solicitacao": "Solicito indicação do endereço no portal da transparência onde constam as portarias de nomeação de comissão técnica publicadas no último trimestre. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente."
+      }
+    },
+    {
+      "name": "production-099",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-099",
+        "data_registro": "2026-11-28T19:34:00-03:00",
+        "orgao_destinatario": "Universidade Federal de Exemplo (UFEX)",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Calendário acadêmico vigente",
+        "detalhamento_solicitacao": "Solicito cópia em PDF do calendário acadêmico aprovado para o semestre letivo atual, indicando as datas de matrícula, recesso e encerramento de período. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-100",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-100",
+        "data_registro": "2026-11-28T19:42:00-03:00",
+        "orgao_destinatario": "Ministério da Saúde",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Dados brutos de aquisição de insumos hospitalares",
+        "detalhamento_solicitacao": "Solicito dados brutos e histórico completo de compras emergenciais, incluindo todas as notas fiscais liquidadas e respectivos termos aditivos nos anos de 2020 a 2024. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-101",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-101",
+        "data_registro": "2026-11-28T19:49:00-03:00",
+        "orgao_destinatario": "Universidade Federal do Litoral Fictício (UFLF)",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Calendário acadêmico vigente",
+        "detalhamento_solicitacao": "Solicito cópia em PDF do calendário acadêmico aprovado para o semestre letivo atual, indicando as datas de matrícula, recesso e encerramento de período. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes."
+      }
+    },
+    {
+      "name": "production-102",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-102",
+        "data_registro": "2026-11-28T19:55:00-03:00",
+        "orgao_destinatario": "Ministério da Saúde",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Tabelas orçamentárias e prestação de contas detalhada",
+        "detalhamento_solicitacao": "Peço a extração de tabelas orçamentárias detalhadas por rubrica, acompanhadas da compilação de relatórios de auditoria e justificativas técnicas de remanejamento. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-103",
+      "dataset": "production",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-PROD-103",
+        "data_registro": "2026-11-28T20:06:00-03:00",
+        "orgao_destinatario": "Instituto Nacional de Metrologia, Qualidade e Tecnologia (INMETRO)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Supervisão prudencial e tratamento de consultas de mercado",
+        "detalhamento_solicitacao": "Solicito explicação abrangente sobre o procedimento interno utilizado para triagem e distribuição de consultas técnicas encaminhadas por agentes regulados sobre interpretação de obrigações de prestação de informações periódicas, detalhando instâncias de revisão jurídica e critérios para publicação de orientações gerais ao mercado. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes."
+      }
+    },
+    {
+      "name": "production-104",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-104",
+        "data_registro": "2026-11-28T20:08:00-03:00",
+        "orgao_destinatario": "Ministério da Saúde",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Dados brutos de aquisição de insumos hospitalares",
+        "detalhamento_solicitacao": "Solicito dados brutos e histórico completo de compras emergenciais, incluindo todas as notas fiscais liquidadas e respectivos termos aditivos nos anos de 2020 a 2024. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-105",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-105",
+        "data_registro": "2026-11-28T20:20:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Telecomunicações (ANATEL)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Resolução normativa de governança",
+        "detalhamento_solicitacao": "Peço a íntegra em cópia em PDF da resolução mais recente que define o regimento interno do conselho deliberativo do órgão. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente."
+      }
+    },
+    {
+      "name": "production-106",
+      "dataset": "production",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-PROD-106",
+        "data_registro": "2026-11-28T20:27:00-03:00",
+        "orgao_destinatario": "Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Acompanhamento de planos de manejo e consulta a comunidades locais",
+        "detalhamento_solicitacao": "Requeiro esclarecimentos detalhados sobre as etapas de elaboração, revisão técnica e aprovação de planos de manejo em áreas protegidas quando há necessidade de articulação com conselhos consultivos e órgãos parceiros, indicando prazos internos de referência e mecanismos de registro de manifestações recebidas durante o processo. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-107",
+      "dataset": "production",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-PROD-107",
+        "data_registro": "2026-11-28T20:30:00-03:00",
+        "orgao_destinatario": "Ministério do Trabalho e Emprego",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Pedido incompleto",
+        "detalhamento_solicitacao": "Ver",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-108",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-108",
+        "data_registro": "2026-11-28T20:38:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sudeste",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tabela consolidada de atendimentos presenciais",
+        "detalhamento_solicitacao": "Peço tabela consolidada com o quantitativo mensal de atendimentos presenciais e remotos realizados pela unidade regional no semestre anterior. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional."
+      }
+    },
+    {
+      "name": "production-109",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-109",
+        "data_registro": "2026-11-28T20:47:00-03:00",
+        "orgao_destinatario": "Ministério da Fazenda",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Microdados de contratos e despesas públicas",
+        "detalhamento_solicitacao": "Solicito microdados completos de todas as notas fiscais, termos aditivos e empenhos executados nos anos de 2020 a 2024, em formato descompactado para conferência. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-110",
+      "dataset": "production",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-PROD-110",
+        "data_registro": "2026-11-28T20:50:00-03:00",
+        "orgao_destinatario": "",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Pedido incompleto",
+        "detalhamento_solicitacao": "Solicito informações gerais sobre atendimento ao público.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-111",
+      "dataset": "production",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-PROD-111",
+        "data_registro": "2026-11-28T20:57:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Energia Elétrica (ANEEL)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Correspondência",
+        "resumo_solicitacao": "Integração intersetorial em processos de licenciamento complexo",
+        "detalhamento_solicitacao": "Solicito detalhamento completo do fluxo de coordenação entre as diretorias técnicas envolvidas na análise de processos de licenciamento que demandam parecer conjunto de mais de uma superintendência estadual, indicando como são tratados pedidos de complementação documental, quais marcos internos controlam o andamento e de que maneira a ouvidoria acompanha situações com prorrogação de prazo em projetos de grande porte. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-112",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-PROD-112",
+        "data_registro": "2026-11-28T21:07:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Nordeste",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Tabela consolidada de atendimentos presenciais",
+        "detalhamento_solicitacao": "Peço tabela consolidada com o quantitativo mensal de atendimentos presenciais e remotos realizados pela unidade regional no semestre anterior. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-113",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-113",
+        "data_registro": "2026-11-28T21:16:00-03:00",
+        "orgao_destinatario": "Ministério da Gestão e da Inovação em Serviços Públicos",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Calendário acadêmico vigente",
+        "detalhamento_solicitacao": "Solicito cópia em PDF do calendário acadêmico aprovado para o semestre letivo atual, indicando as datas de matrícula, recesso e encerramento de período. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-114",
+      "dataset": "production",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-PROD-114",
+        "data_registro": "2026-11-28T21:20:00-03:00",
+        "orgao_destinatario": "Ministério do Trabalho e Emprego",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Pedido incompleto",
+        "detalhamento_solicitacao": "Info",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-115",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-115",
+        "data_registro": "2026-11-28T21:26:00-03:00",
+        "orgao_destinatario": "Ministério da Educação",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Resolução normativa de governança",
+        "detalhamento_solicitacao": "Peço a íntegra em cópia em PDF da resolução mais recente que define o regimento interno do conselho deliberativo do órgão. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-116",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-116",
+        "data_registro": "2026-11-28T21:32:00-03:00",
+        "orgao_destinatario": "Ministério dos Transportes",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Tabelas orçamentárias e prestação de contas detalhada",
+        "detalhamento_solicitacao": "Peço a extração de tabelas orçamentárias detalhadas por rubrica, acompanhadas da compilação de relatórios de auditoria e justificativas técnicas de remanejamento. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-117",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-117",
+        "data_registro": "2026-11-28T21:41:00-03:00",
+        "orgao_destinatario": "Ministério da Saúde",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Dados brutos de aquisição de insumos hospitalares",
+        "detalhamento_solicitacao": "Solicito dados brutos e histórico completo de compras emergenciais, incluindo todas as notas fiscais liquidadas e respectivos termos aditivos nos anos de 2020 a 2024. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Por fim, solicito informar o cronograma de atualização dessas bases, a unidade técnica custodiante de cada fonte consultada e os critérios adotados para anonimização de campos sensíveis antes da disponibilização ao cidadão requerente. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-118",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-PROD-118",
+        "data_registro": "2026-11-28T21:51:00-03:00",
+        "orgao_destinatario": "Ministério da Fazenda",
+        "origem_solicitacao": "Aplicativo Móvel",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tabelas orçamentárias e prestação de contas detalhada",
+        "detalhamento_solicitacao": "Peço a extração de tabelas orçamentárias detalhadas por rubrica, acompanhadas da compilação de relatórios de auditoria e justificativas técnicas de remanejamento. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-119",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-119",
+        "data_registro": "2026-11-28T21:56:00-03:00",
+        "orgao_destinatario": "Controladoria-Geral da União (CGU)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Consulta a documentos de transparência ativa",
+        "detalhamento_solicitacao": "Solicito indicação do endereço no portal da transparência onde constam as portarias de nomeação de comissão técnica publicadas no último trimestre. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Destaco que a demanda envolve múltiplos setores técnicos e exige cotejamento entre relatórios gerenciais trimestrais, atas de comitês temáticos e registros de execução física referentes aos três últimos ciclos anuais de planejamento institucional. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    },
+    {
+      "name": "production-120",
+      "dataset": "production",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-PROD-120",
+        "data_registro": "2026-11-28T22:01:00-03:00",
+        "orgao_destinatario": "Ministério da Educação",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Link público de portaria institucional",
+        "detalhamento_solicitacao": "Gostaria de obter o link público no portal da transparência referente à portaria que organiza o horário de atendimento presencial da unidade. Caso parte dos documentos esteja sob guarda de superintendências regionais ou sistemas legados distintos, peço consolidar os levantamentos em arquivo único estruturado com dicionário de variáveis e explicação dos filtros aplicados na extração. Adicionalmente, solicito que a resposta discrimine separadamente os registros por unidade da federação, mês de competência, natureza da ação administrativa e situação do encaminhamento interno, acompanhada de nota metodológica sobre eventuais lacunas. Requeiro ainda a indicação expressa de todos os processos administrativos correlatos tramitados entre 2021 e 2025, com resumo das justificativas técnicas apresentadas em cada etapa de revisão, bem como eventuais recomendações de controle interno pendentes.",
+        "prazo_atendimento": "2026-12-18"
+      }
+    }
+  ]
+}

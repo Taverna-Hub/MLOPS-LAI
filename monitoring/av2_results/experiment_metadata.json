@@ -1,0 +1,19 @@
+{
+  "started_at_utc": "2026-11-29T14:12:13+00:00",
+  "finished_at_utc": "2026-11-29T14:18:28+00:00",
+  "base_url": "http://localhost:8000",
+  "health": {
+    "status": "healthy",
+    "version": "1.0.0",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "device": "remote"
+  },
+  "reference_dataset": "monitoring/datasets/reference.json",
+  "production_dataset": "monitoring/datasets/production.json",
+  "reference_count": 120,
+  "production_count": 120,
+  "reference_ok": 120,
+  "production_ok": 120,
+  "matched_server_logs": 240,
+  "remote_delay_seconds": 1.5
+}

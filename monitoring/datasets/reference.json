@@ -1,0 +1,2018 @@
+{
+  "dataset": "reference",
+  "seed": 20261129,
+  "count": 120,
+  "description": "Conjunto de referência curado (baseline ideal em t0) com distribuição equilibrada de órgãos, textos concisos e baixa abstenção. Dados 100% fictícios e anonimizados.",
+  "planned_composition": {
+    "baixo": 48,
+    "medio_inss": 36,
+    "alto": 20,
+    "abstencao": 4,
+    "modelo_remoto": 12
+  },
+  "cases": [
+    {
+      "name": "reference-001",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-001",
+        "data_registro": "2026-11-16T08:08:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Nordeste",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Fluxo operacional de atendimento ao segurado",
+        "detalhamento_solicitacao": "Gostaria de saber quais etapas compõem o fluxo interno de triagem de exigências documentais e o prazo médio observado pela gerência executiva regional. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais."
+      }
+    },
+    {
+      "name": "reference-002",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-002",
+        "data_registro": "2026-11-16T08:18:00-03:00",
+        "orgao_destinatario": "Ministério da Gestão e da Inovação em Serviços Públicos",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Consulta a documentos de transparência ativa",
+        "detalhamento_solicitacao": "Solicito indicação do endereço no portal da transparência onde constam as portarias de nomeação de comissão técnica publicadas no último trimestre. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais."
+      }
+    },
+    {
+      "name": "reference-003",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-003",
+        "data_registro": "2026-11-16T08:25:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sul",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tabela consolidada de atendimentos presenciais",
+        "detalhamento_solicitacao": "Peço tabela consolidada com o quantitativo mensal de atendimentos presenciais e remotos realizados pela unidade regional no semestre anterior. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-004",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-004",
+        "data_registro": "2026-11-16T08:32:00-03:00",
+        "orgao_destinatario": "Universidade Federal do Litoral Fictício (UFLF)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Link público de portaria institucional",
+        "detalhamento_solicitacao": "Gostaria de obter o link público no portal da transparência referente à portaria que organiza o horário de atendimento presencial da unidade. Solicito resposta em formato aberto ou texto simples para facilitar a leitura."
+      }
+    },
+    {
+      "name": "reference-005",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-005",
+        "data_registro": "2026-11-16T08:36:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sul",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Tabela consolidada de atendimentos presenciais",
+        "detalhamento_solicitacao": "Peço tabela consolidada com o quantitativo mensal de atendimentos presenciais e remotos realizados pela unidade regional no semestre anterior. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada."
+      }
+    },
+    {
+      "name": "reference-006",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-006",
+        "data_registro": "2026-11-16T08:46:00-03:00",
+        "orgao_destinatario": "Instituto Nacional do Seguro Social (INSS)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Fluxo operacional de atendimento ao segurado",
+        "detalhamento_solicitacao": "Gostaria de saber quais etapas compõem o fluxo interno de triagem de exigências documentais e o prazo médio observado pela gerência executiva regional."
+      }
+    },
+    {
+      "name": "reference-007",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-007",
+        "data_registro": "2026-11-16T08:54:00-03:00",
+        "orgao_destinatario": "Ministério da Fazenda",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Dados brutos de aquisição de insumos hospitalares",
+        "detalhamento_solicitacao": "Solicito dados brutos e histórico completo de compras emergenciais, incluindo todas as notas fiscais liquidadas e respectivos termos aditivos nos anos de 2020 a 2024."
+      }
+    },
+    {
+      "name": "reference-008",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-008",
+        "data_registro": "2026-11-16T08:56:00-03:00",
+        "orgao_destinatario": "Controladoria-Geral da União (CGU)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Consulta a documentos de transparência ativa",
+        "detalhamento_solicitacao": "Solicito indicação do endereço no portal da transparência onde constam as portarias de nomeação de comissão técnica publicadas no último trimestre. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais. Solicito resposta em formato aberto ou texto simples para facilitar a leitura."
+      }
+    },
+    {
+      "name": "reference-009",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-009",
+        "data_registro": "2026-11-16T09:05:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sul",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Fluxo operacional de atendimento ao segurado",
+        "detalhamento_solicitacao": "Gostaria de saber quais etapas compõem o fluxo interno de triagem de exigências documentais e o prazo médio observado pela gerência executiva regional. Solicito resposta em formato aberto ou texto simples para facilitar a leitura. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-010",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-010",
+        "data_registro": "2026-11-16T09:11:00-03:00",
+        "orgao_destinatario": "Ministério da Gestão e da Inovação em Serviços Públicos",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Cópia de edital de seleção pública",
+        "detalhamento_solicitacao": "Solicito acesso ao edital vigente de seleção simplificada e eventuais retificações disponibilizadas em publicação regular no sítio eletrônico oficial. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-011",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-011",
+        "data_registro": "2026-11-16T09:22:00-03:00",
+        "orgao_destinatario": "Ministério do Desenvolvimento Social",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Microdados de contratos e despesas públicas",
+        "detalhamento_solicitacao": "Solicito microdados completos de todas as notas fiscais, termos aditivos e empenhos executados nos anos de 2020 a 2024, em formato descompactado para conferência.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-012",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-012",
+        "data_registro": "2026-11-16T09:24:00-03:00",
+        "orgao_destinatario": "Universidade Federal de Exemplo (UFEX)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Resolução normativa de governança",
+        "detalhamento_solicitacao": "Peço a íntegra em cópia em PDF da resolução mais recente que define o regimento interno do conselho deliberativo do órgão."
+      }
+    },
+    {
+      "name": "reference-013",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-013",
+        "data_registro": "2026-11-16T09:36:00-03:00",
+        "orgao_destinatario": "Controladoria-Geral da União (CGU)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Correspondência",
+        "resumo_solicitacao": "Consulta a documentos de transparência ativa",
+        "detalhamento_solicitacao": "Solicito indicação do endereço no portal da transparência onde constam as portarias de nomeação de comissão técnica publicadas no último trimestre.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-014",
+      "dataset": "reference",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-REF-014",
+        "data_registro": "2026-11-16T09:38:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Saúde Suplementar (ANS)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Pedido incompleto",
+        "detalhamento_solicitacao": "Ver"
+      }
+    },
+    {
+      "name": "reference-015",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-015",
+        "data_registro": "2026-11-16T09:47:00-03:00",
+        "orgao_destinatario": "Fundo Nacional de Desenvolvimento da Educação (FNDE)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tabelas orçamentárias e prestação de contas detalhada",
+        "detalhamento_solicitacao": "Peço a extração de tabelas orçamentárias detalhadas por rubrica, acompanhadas da compilação de relatórios de auditoria e justificativas técnicas de remanejamento. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada."
+      }
+    },
+    {
+      "name": "reference-016",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-016",
+        "data_registro": "2026-11-16T09:57:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Nordeste",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Estatísticas de agendamento de perícia médica",
+        "detalhamento_solicitacao": "Solicito as estatísticas consolidadas dos últimos 6 meses sobre o tempo médio de espera para agendamento de perícia médica nas agências de abrangência regional. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido. Solicito resposta em formato aberto ou texto simples para facilitar a leitura."
+      }
+    },
+    {
+      "name": "reference-017",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-017",
+        "data_registro": "2026-11-16T10:03:00-03:00",
+        "orgao_destinatario": "Universidade Federal de Exemplo (UFEX)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Calendário acadêmico vigente",
+        "detalhamento_solicitacao": "Solicito cópia em PDF do calendário acadêmico aprovado para o semestre letivo atual, indicando as datas de matrícula, recesso e encerramento de período.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-018",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-018",
+        "data_registro": "2026-11-16T10:07:00-03:00",
+        "orgao_destinatario": "Controladoria-Geral da União (CGU)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Cópia de edital de seleção pública",
+        "detalhamento_solicitacao": "Solicito acesso ao edital vigente de seleção simplificada e eventuais retificações disponibilizadas em publicação regular no sítio eletrônico oficial. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-019",
+      "dataset": "reference",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-REF-019",
+        "data_registro": "2026-11-16T10:15:00-03:00",
+        "orgao_destinatario": "Ministério do Trabalho e Emprego",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Pedido incompleto",
+        "detalhamento_solicitacao": "Info",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-020",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-020",
+        "data_registro": "2026-11-16T10:24:00-03:00",
+        "orgao_destinatario": "Instituto Nacional do Seguro Social (INSS)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Fluxo operacional de atendimento ao segurado",
+        "detalhamento_solicitacao": "Gostaria de saber quais etapas compõem o fluxo interno de triagem de exigências documentais e o prazo médio observado pela gerência executiva regional. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido. A informação será utilizada para fins de acompanhamento acadêmico e controle social.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-021",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-021",
+        "data_registro": "2026-11-16T10:30:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sudeste",
+        "origem_solicitacao": "Telefone",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Estatísticas de agendamento de perícia médica",
+        "detalhamento_solicitacao": "Solicito as estatísticas consolidadas dos últimos 6 meses sobre o tempo médio de espera para agendamento de perícia médica nas agências de abrangência regional. A informação será utilizada para fins de acompanhamento acadêmico e controle social.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-022",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-022",
+        "data_registro": "2026-11-16T10:37:00-03:00",
+        "orgao_destinatario": "Controladoria-Geral da União (CGU)",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Link público de portaria institucional",
+        "detalhamento_solicitacao": "Gostaria de obter o link público no portal da transparência referente à portaria que organiza o horário de atendimento presencial da unidade.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-023",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-023",
+        "data_registro": "2026-11-16T10:46:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sudeste",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tabela consolidada de atendimentos presenciais",
+        "detalhamento_solicitacao": "Peço tabela consolidada com o quantitativo mensal de atendimentos presenciais e remotos realizados pela unidade regional no semestre anterior. A informação será utilizada para fins de acompanhamento acadêmico e controle social. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-024",
+      "dataset": "reference",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-REF-024",
+        "data_registro": "2026-11-16T10:50:00-03:00",
+        "orgao_destinatario": "Banco Central do Brasil (BCB)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Governança de sistemas de monitoramento hidrológico",
+        "detalhamento_solicitacao": "Gostaria de saber qual coordenação mantém as estações telemétricas federais e com que periodicidade ocorre a validação das leituras divulgadas. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais."
+      }
+    },
+    {
+      "name": "reference-025",
+      "dataset": "reference",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-REF-025",
+        "data_registro": "2026-11-16T10:59:00-03:00",
+        "orgao_destinatario": "Correios",
+        "origem_solicitacao": "Telefone",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Pedido incompleto",
+        "detalhamento_solicitacao": "?",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-026",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-026",
+        "data_registro": "2026-11-16T11:03:00-03:00",
+        "orgao_destinatario": "Departamento Nacional de Infraestrutura de Transportes (DNIT)",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Dados brutos de aquisição de insumos hospitalares",
+        "detalhamento_solicitacao": "Solicito dados brutos e histórico completo de compras emergenciais, incluindo todas as notas fiscais liquidadas e respectivos termos aditivos nos anos de 2020 a 2024.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-027",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-027",
+        "data_registro": "2026-11-16T11:14:00-03:00",
+        "orgao_destinatario": "Ministério da Gestão e da Inovação em Serviços Públicos",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Calendário acadêmico vigente",
+        "detalhamento_solicitacao": "Solicito cópia em PDF do calendário acadêmico aprovado para o semestre letivo atual, indicando as datas de matrícula, recesso e encerramento de período. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais."
+      }
+    },
+    {
+      "name": "reference-028",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-028",
+        "data_registro": "2026-11-16T11:20:00-03:00",
+        "orgao_destinatario": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Resolução normativa de governança",
+        "detalhamento_solicitacao": "Peço a íntegra em cópia em PDF da resolução mais recente que define o regimento interno do conselho deliberativo do órgão. A informação será utilizada para fins de acompanhamento acadêmico e controle social. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-029",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-029",
+        "data_registro": "2026-11-16T11:28:00-03:00",
+        "orgao_destinatario": "Universidade Federal de Exemplo (UFEX)",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Link público de portaria institucional",
+        "detalhamento_solicitacao": "Gostaria de obter o link público no portal da transparência referente à portaria que organiza o horário de atendimento presencial da unidade.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-030",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-030",
+        "data_registro": "2026-11-16T11:32:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sudeste",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tabela consolidada de atendimentos presenciais",
+        "detalhamento_solicitacao": "Peço tabela consolidada com o quantitativo mensal de atendimentos presenciais e remotos realizados pela unidade regional no semestre anterior. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais."
+      }
+    },
+    {
+      "name": "reference-031",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-031",
+        "data_registro": "2026-11-16T11:42:00-03:00",
+        "orgao_destinatario": "Ministério da Educação",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Cópia de edital de seleção pública",
+        "detalhamento_solicitacao": "Solicito acesso ao edital vigente de seleção simplificada e eventuais retificações disponibilizadas em publicação regular no sítio eletrônico oficial. A informação será utilizada para fins de acompanhamento acadêmico e controle social.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-032",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-032",
+        "data_registro": "2026-11-16T11:45:00-03:00",
+        "orgao_destinatario": "Instituto Nacional do Seguro Social (INSS)",
+        "origem_solicitacao": "Telefone",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Estatísticas de agendamento de perícia médica",
+        "detalhamento_solicitacao": "Solicito as estatísticas consolidadas dos últimos 6 meses sobre o tempo médio de espera para agendamento de perícia médica nas agências de abrangência regional."
+      }
+    },
+    {
+      "name": "reference-033",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-033",
+        "data_registro": "2026-11-16T11:53:00-03:00",
+        "orgao_destinatario": "Universidade Federal do Litoral Fictício (UFLF)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Calendário acadêmico vigente",
+        "detalhamento_solicitacao": "Solicito cópia em PDF do calendário acadêmico aprovado para o semestre letivo atual, indicando as datas de matrícula, recesso e encerramento de período. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-034",
+      "dataset": "reference",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-REF-034",
+        "data_registro": "2026-11-16T12:00:00-03:00",
+        "orgao_destinatario": "Instituto Nacional de Metrologia, Qualidade e Tecnologia (INMETRO)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Governança de sistemas de monitoramento hidrológico",
+        "detalhamento_solicitacao": "Gostaria de saber qual coordenação mantém as estações telemétricas federais e com que periodicidade ocorre a validação das leituras divulgadas.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-035",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-035",
+        "data_registro": "2026-11-16T12:07:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sudeste",
+        "origem_solicitacao": "Telefone",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Fluxo operacional de atendimento ao segurado",
+        "detalhamento_solicitacao": "Gostaria de saber quais etapas compõem o fluxo interno de triagem de exigências documentais e o prazo médio observado pela gerência executiva regional.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-036",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-036",
+        "data_registro": "2026-11-16T12:14:00-03:00",
+        "orgao_destinatario": "Ministério da Educação",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Link público de portaria institucional",
+        "detalhamento_solicitacao": "Gostaria de obter o link público no portal da transparência referente à portaria que organiza o horário de atendimento presencial da unidade. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido. A informação será utilizada para fins de acompanhamento acadêmico e controle social.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-037",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-037",
+        "data_registro": "2026-11-16T12:22:00-03:00",
+        "orgao_destinatario": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Cópia de edital de seleção pública",
+        "detalhamento_solicitacao": "Solicito acesso ao edital vigente de seleção simplificada e eventuais retificações disponibilizadas em publicação regular no sítio eletrônico oficial. A informação será utilizada para fins de acompanhamento acadêmico e controle social."
+      }
+    },
+    {
+      "name": "reference-038",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-038",
+        "data_registro": "2026-11-16T12:28:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Nordeste",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tempo médio de análise de requerimentos",
+        "detalhamento_solicitacao": "Solicito informação sobre o tempo médio de análise administrativa de requerimentos protocolados nos últimos 6 meses, agrupado por tipo de serviço. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais."
+      }
+    },
+    {
+      "name": "reference-039",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-039",
+        "data_registro": "2026-11-16T12:38:00-03:00",
+        "orgao_destinatario": "Instituto Nacional do Seguro Social (INSS)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tabela consolidada de atendimentos presenciais",
+        "detalhamento_solicitacao": "Peço tabela consolidada com o quantitativo mensal de atendimentos presenciais e remotos realizados pela unidade regional no semestre anterior. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-040",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-040",
+        "data_registro": "2026-11-16T12:45:00-03:00",
+        "orgao_destinatario": "Ministério da Educação",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Link público de portaria institucional",
+        "detalhamento_solicitacao": "Gostaria de obter o link público no portal da transparência referente à portaria que organiza o horário de atendimento presencial da unidade. A informação será utilizada para fins de acompanhamento acadêmico e controle social.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-041",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-041",
+        "data_registro": "2026-11-16T12:51:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sul",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Tempo médio de análise de requerimentos",
+        "detalhamento_solicitacao": "Solicito informação sobre o tempo médio de análise administrativa de requerimentos protocolados nos últimos 6 meses, agrupado por tipo de serviço."
+      }
+    },
+    {
+      "name": "reference-042",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-042",
+        "data_registro": "2026-11-16T12:56:00-03:00",
+        "orgao_destinatario": "Ministério da Saúde",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Dados brutos de aquisição de insumos hospitalares",
+        "detalhamento_solicitacao": "Solicito dados brutos e histórico completo de compras emergenciais, incluindo todas as notas fiscais liquidadas e respectivos termos aditivos nos anos de 2020 a 2024.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-043",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-043",
+        "data_registro": "2026-11-16T13:06:00-03:00",
+        "orgao_destinatario": "Universidade Federal do Litoral Fictício (UFLF)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Resolução normativa de governança",
+        "detalhamento_solicitacao": "Peço a íntegra em cópia em PDF da resolução mais recente que define o regimento interno do conselho deliberativo do órgão. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido."
+      }
+    },
+    {
+      "name": "reference-044",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-044",
+        "data_registro": "2026-11-16T13:09:00-03:00",
+        "orgao_destinatario": "Controladoria-Geral da União (CGU)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Cópia de edital de seleção pública",
+        "detalhamento_solicitacao": "Solicito acesso ao edital vigente de seleção simplificada e eventuais retificações disponibilizadas em publicação regular no sítio eletrônico oficial. Solicito resposta em formato aberto ou texto simples para facilitar a leitura.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-045",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-045",
+        "data_registro": "2026-11-16T13:17:00-03:00",
+        "orgao_destinatario": "Instituto Nacional do Seguro Social (INSS)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Estatísticas de agendamento de perícia médica",
+        "detalhamento_solicitacao": "Solicito as estatísticas consolidadas dos últimos 6 meses sobre o tempo médio de espera para agendamento de perícia médica nas agências de abrangência regional.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-046",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-046",
+        "data_registro": "2026-11-16T13:25:00-03:00",
+        "orgao_destinatario": "Universidade Federal do Litoral Fictício (UFLF)",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Link público de portaria institucional",
+        "detalhamento_solicitacao": "Gostaria de obter o link público no portal da transparência referente à portaria que organiza o horário de atendimento presencial da unidade.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-047",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-047",
+        "data_registro": "2026-11-16T13:34:00-03:00",
+        "orgao_destinatario": "Universidade Federal do Litoral Fictício (UFLF)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Calendário acadêmico vigente",
+        "detalhamento_solicitacao": "Solicito cópia em PDF do calendário acadêmico aprovado para o semestre letivo atual, indicando as datas de matrícula, recesso e encerramento de período. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada."
+      }
+    },
+    {
+      "name": "reference-048",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-048",
+        "data_registro": "2026-11-16T13:40:00-03:00",
+        "orgao_destinatario": "Controladoria-Geral da União (CGU)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Calendário acadêmico vigente",
+        "detalhamento_solicitacao": "Solicito cópia em PDF do calendário acadêmico aprovado para o semestre letivo atual, indicando as datas de matrícula, recesso e encerramento de período.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-049",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-049",
+        "data_registro": "2026-11-16T13:46:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sudeste",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Tempo médio de análise de requerimentos",
+        "detalhamento_solicitacao": "Solicito informação sobre o tempo médio de análise administrativa de requerimentos protocolados nos últimos 6 meses, agrupado por tipo de serviço. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada. Solicito resposta em formato aberto ou texto simples para facilitar a leitura.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-050",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-050",
+        "data_registro": "2026-11-16T13:50:00-03:00",
+        "orgao_destinatario": "Departamento Nacional de Infraestrutura de Transportes (DNIT)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tabelas orçamentárias e prestação de contas detalhada",
+        "detalhamento_solicitacao": "Peço a extração de tabelas orçamentárias detalhadas por rubrica, acompanhadas da compilação de relatórios de auditoria e justificativas técnicas de remanejamento.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-051",
+      "dataset": "reference",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-REF-051",
+        "data_registro": "2026-11-16T14:01:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Energia Elétrica (ANEEL)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Etapas para autorização de visita técnica",
+        "detalhamento_solicitacao": "Solicito informar quais documentos são necessários para pedir autorização de visita técnica a uma unidade gerida pelo órgão e qual setor acompanha a análise. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-052",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-052",
+        "data_registro": "2026-11-16T14:08:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sul",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tabela consolidada de atendimentos presenciais",
+        "detalhamento_solicitacao": "Peço tabela consolidada com o quantitativo mensal de atendimentos presenciais e remotos realizados pela unidade regional no semestre anterior.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-053",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-053",
+        "data_registro": "2026-11-16T14:15:00-03:00",
+        "orgao_destinatario": "Universidade Federal do Litoral Fictício (UFLF)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Consulta a documentos de transparência ativa",
+        "detalhamento_solicitacao": "Solicito indicação do endereço no portal da transparência onde constam as portarias de nomeação de comissão técnica publicadas no último trimestre. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-054",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-054",
+        "data_registro": "2026-11-16T14:19:00-03:00",
+        "orgao_destinatario": "Controladoria-Geral da União (CGU)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Link público de portaria institucional",
+        "detalhamento_solicitacao": "Gostaria de obter o link público no portal da transparência referente à portaria que organiza o horário de atendimento presencial da unidade. A informação será utilizada para fins de acompanhamento acadêmico e controle social. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido."
+      }
+    },
+    {
+      "name": "reference-055",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-055",
+        "data_registro": "2026-11-16T14:26:00-03:00",
+        "orgao_destinatario": "Ministério da Fazenda",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Compilação de relatórios de auditoria interna",
+        "detalhamento_solicitacao": "Requeiro a compilação integral dos relatórios de auditoria e tabelas orçamentárias de execução de convênios firmados no histórico completo dos últimos cinco exercícios. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada."
+      }
+    },
+    {
+      "name": "reference-056",
+      "dataset": "reference",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-REF-056",
+        "data_registro": "2026-11-16T14:34:00-03:00",
+        "orgao_destinatario": "Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Política de preservação de acervos digitais",
+        "detalhamento_solicitacao": "Solicito informações sobre as diretrizes adotadas para digitalização, catalogação e guarda de acervos sob responsabilidade da instituição. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-057",
+      "dataset": "reference",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-REF-057",
+        "data_registro": "2026-11-16T14:40:00-03:00",
+        "orgao_destinatario": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (IBAMA)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Etapas para autorização de visita técnica",
+        "detalhamento_solicitacao": "Solicito informar quais documentos são necessários para pedir autorização de visita técnica a uma unidade gerida pelo órgão e qual setor acompanha a análise. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-058",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-058",
+        "data_registro": "2026-11-16T14:48:00-03:00",
+        "orgao_destinatario": "Ministério da Educação",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Correspondência",
+        "resumo_solicitacao": "Consulta a documentos de transparência ativa",
+        "detalhamento_solicitacao": "Solicito indicação do endereço no portal da transparência onde constam as portarias de nomeação de comissão técnica publicadas no último trimestre. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido. Solicito resposta em formato aberto ou texto simples para facilitar a leitura.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-059",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-059",
+        "data_registro": "2026-11-16T14:54:00-03:00",
+        "orgao_destinatario": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+        "origem_solicitacao": "Telefone",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Cópia de edital de seleção pública",
+        "detalhamento_solicitacao": "Solicito acesso ao edital vigente de seleção simplificada e eventuais retificações disponibilizadas em publicação regular no sítio eletrônico oficial. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido. A informação será utilizada para fins de acompanhamento acadêmico e controle social.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-060",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-060",
+        "data_registro": "2026-11-16T15:00:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sul",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tabela consolidada de atendimentos presenciais",
+        "detalhamento_solicitacao": "Peço tabela consolidada com o quantitativo mensal de atendimentos presenciais e remotos realizados pela unidade regional no semestre anterior.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-061",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-061",
+        "data_registro": "2026-11-16T15:10:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Nordeste",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tempo médio de análise de requerimentos",
+        "detalhamento_solicitacao": "Solicito informação sobre o tempo médio de análise administrativa de requerimentos protocolados nos últimos 6 meses, agrupado por tipo de serviço. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-062",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-062",
+        "data_registro": "2026-11-16T15:15:00-03:00",
+        "orgao_destinatario": "Ministério da Gestão e da Inovação em Serviços Públicos",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Consulta a documentos de transparência ativa",
+        "detalhamento_solicitacao": "Solicito indicação do endereço no portal da transparência onde constam as portarias de nomeação de comissão técnica publicadas no último trimestre. Solicito resposta em formato aberto ou texto simples para facilitar a leitura.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-063",
+      "dataset": "reference",
+      "kind": "abstencao",
+      "expected_status": 200,
+      "expected_level": "INDETERMINADO",
+      "payload": {
+        "protocolo": "AV2-REF-063",
+        "data_registro": "2026-11-16T15:23:00-03:00",
+        "orgao_destinatario": "Ministério da Justiça e Segurança Pública",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Pedido incompleto",
+        "detalhamento_solicitacao": "Oi",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-064",
+      "dataset": "reference",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-REF-064",
+        "data_registro": "2026-11-16T15:29:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Transportes Terrestres (ANTT)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Política de preservação de acervos digitais",
+        "detalhamento_solicitacao": "Solicito informações sobre as diretrizes adotadas para digitalização, catalogação e guarda de acervos sob responsabilidade da instituição. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-065",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-065",
+        "data_registro": "2026-11-16T15:37:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sudeste",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Estatísticas de agendamento de perícia médica",
+        "detalhamento_solicitacao": "Solicito as estatísticas consolidadas dos últimos 6 meses sobre o tempo médio de espera para agendamento de perícia médica nas agências de abrangência regional. A informação será utilizada para fins de acompanhamento acadêmico e controle social.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-066",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-066",
+        "data_registro": "2026-11-16T15:43:00-03:00",
+        "orgao_destinatario": "Ministério da Fazenda",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Dados brutos de aquisição de insumos hospitalares",
+        "detalhamento_solicitacao": "Solicito dados brutos e histórico completo de compras emergenciais, incluindo todas as notas fiscais liquidadas e respectivos termos aditivos nos anos de 2020 a 2024. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-067",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-067",
+        "data_registro": "2026-11-16T15:49:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Telecomunicações (ANATEL)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Resolução normativa de governança",
+        "detalhamento_solicitacao": "Peço a íntegra em cópia em PDF da resolução mais recente que define o regimento interno do conselho deliberativo do órgão. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-068",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-068",
+        "data_registro": "2026-11-16T15:57:00-03:00",
+        "orgao_destinatario": "Instituto Nacional do Seguro Social (INSS)",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "Correspondência",
+        "resumo_solicitacao": "Fluxo operacional de atendimento ao segurado",
+        "detalhamento_solicitacao": "Gostaria de saber quais etapas compõem o fluxo interno de triagem de exigências documentais e o prazo médio observado pela gerência executiva regional. Solicito resposta em formato aberto ou texto simples para facilitar a leitura. A informação será utilizada para fins de acompanhamento acadêmico e controle social.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-069",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-069",
+        "data_registro": "2026-11-16T16:04:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sul",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tempo médio de análise de requerimentos",
+        "detalhamento_solicitacao": "Solicito informação sobre o tempo médio de análise administrativa de requerimentos protocolados nos últimos 6 meses, agrupado por tipo de serviço. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-070",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-070",
+        "data_registro": "2026-11-16T16:11:00-03:00",
+        "orgao_destinatario": "Fundo Nacional de Desenvolvimento da Educação (FNDE)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Dados brutos de aquisição de insumos hospitalares",
+        "detalhamento_solicitacao": "Solicito dados brutos e histórico completo de compras emergenciais, incluindo todas as notas fiscais liquidadas e respectivos termos aditivos nos anos de 2020 a 2024.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-071",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-071",
+        "data_registro": "2026-11-16T16:20:00-03:00",
+        "orgao_destinatario": "Ministério da Fazenda",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Microdados de contratos e despesas públicas",
+        "detalhamento_solicitacao": "Solicito microdados completos de todas as notas fiscais, termos aditivos e empenhos executados nos anos de 2020 a 2024, em formato descompactado para conferência. Solicito resposta em formato aberto ou texto simples para facilitar a leitura.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-072",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-072",
+        "data_registro": "2026-11-16T16:26:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Nordeste",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "Correspondência",
+        "resumo_solicitacao": "Estatísticas de agendamento de perícia médica",
+        "detalhamento_solicitacao": "Solicito as estatísticas consolidadas dos últimos 6 meses sobre o tempo médio de espera para agendamento de perícia médica nas agências de abrangência regional.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-073",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-073",
+        "data_registro": "2026-11-16T16:36:00-03:00",
+        "orgao_destinatario": "Universidade Federal de Exemplo (UFEX)",
+        "origem_solicitacao": "Telefone",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Calendário acadêmico vigente",
+        "detalhamento_solicitacao": "Solicito cópia em PDF do calendário acadêmico aprovado para o semestre letivo atual, indicando as datas de matrícula, recesso e encerramento de período. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-074",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-074",
+        "data_registro": "2026-11-16T16:39:00-03:00",
+        "orgao_destinatario": "Departamento Nacional de Infraestrutura de Transportes (DNIT)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tabelas orçamentárias e prestação de contas detalhada",
+        "detalhamento_solicitacao": "Peço a extração de tabelas orçamentárias detalhadas por rubrica, acompanhadas da compilação de relatórios de auditoria e justificativas técnicas de remanejamento.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-075",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-075",
+        "data_registro": "2026-11-16T16:50:00-03:00",
+        "orgao_destinatario": "Ministério da Educação",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Cópia de edital de seleção pública",
+        "detalhamento_solicitacao": "Solicito acesso ao edital vigente de seleção simplificada e eventuais retificações disponibilizadas em publicação regular no sítio eletrônico oficial. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais. Solicito resposta em formato aberto ou texto simples para facilitar a leitura.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-076",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-076",
+        "data_registro": "2026-11-16T16:57:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sul",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Tempo médio de análise de requerimentos",
+        "detalhamento_solicitacao": "Solicito informação sobre o tempo médio de análise administrativa de requerimentos protocolados nos últimos 6 meses, agrupado por tipo de serviço. Solicito resposta em formato aberto ou texto simples para facilitar a leitura.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-077",
+      "dataset": "reference",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-REF-077",
+        "data_registro": "2026-11-16T17:03:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Águas e Saneamento Básico (ANA)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Critérios de priorização de fiscalização ambiental",
+        "detalhamento_solicitacao": "Gostaria de compreender quais critérios técnicos orientam a programação anual de vistorias de campo e como demandas externas são enquadradas na fila. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-078",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-078",
+        "data_registro": "2026-11-16T17:06:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Telecomunicações (ANATEL)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Calendário acadêmico vigente",
+        "detalhamento_solicitacao": "Solicito cópia em PDF do calendário acadêmico aprovado para o semestre letivo atual, indicando as datas de matrícula, recesso e encerramento de período. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-079",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-079",
+        "data_registro": "2026-11-16T17:14:00-03:00",
+        "orgao_destinatario": "Fundo Nacional de Desenvolvimento da Educação (FNDE)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Microdados de contratos e despesas públicas",
+        "detalhamento_solicitacao": "Solicito microdados completos de todas as notas fiscais, termos aditivos e empenhos executados nos anos de 2020 a 2024, em formato descompactado para conferência. A informação será utilizada para fins de acompanhamento acadêmico e controle social. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-080",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-080",
+        "data_registro": "2026-11-16T17:22:00-03:00",
+        "orgao_destinatario": "Controladoria-Geral da União (CGU)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Cópia de edital de seleção pública",
+        "detalhamento_solicitacao": "Solicito acesso ao edital vigente de seleção simplificada e eventuais retificações disponibilizadas em publicação regular no sítio eletrônico oficial.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-081",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-081",
+        "data_registro": "2026-11-16T17:31:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sudeste",
+        "origem_solicitacao": "Telefone",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Fluxo operacional de atendimento ao segurado",
+        "detalhamento_solicitacao": "Gostaria de saber quais etapas compõem o fluxo interno de triagem de exigências documentais e o prazo médio observado pela gerência executiva regional. Solicito resposta em formato aberto ou texto simples para facilitar a leitura. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-082",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-082",
+        "data_registro": "2026-11-16T17:35:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sul",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tempo médio de análise de requerimentos",
+        "detalhamento_solicitacao": "Solicito informação sobre o tempo médio de análise administrativa de requerimentos protocolados nos últimos 6 meses, agrupado por tipo de serviço."
+      }
+    },
+    {
+      "name": "reference-083",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-083",
+        "data_registro": "2026-11-16T17:44:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sul",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Fluxo operacional de atendimento ao segurado",
+        "detalhamento_solicitacao": "Gostaria de saber quais etapas compõem o fluxo interno de triagem de exigências documentais e o prazo médio observado pela gerência executiva regional.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-084",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-084",
+        "data_registro": "2026-11-16T17:48:00-03:00",
+        "orgao_destinatario": "Ministério da Saúde",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tabelas orçamentárias e prestação de contas detalhada",
+        "detalhamento_solicitacao": "Peço a extração de tabelas orçamentárias detalhadas por rubrica, acompanhadas da compilação de relatórios de auditoria e justificativas técnicas de remanejamento.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-085",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-085",
+        "data_registro": "2026-11-16T18:00:00-03:00",
+        "orgao_destinatario": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Consulta a documentos de transparência ativa",
+        "detalhamento_solicitacao": "Solicito indicação do endereço no portal da transparência onde constam as portarias de nomeação de comissão técnica publicadas no último trimestre. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-086",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-086",
+        "data_registro": "2026-11-16T18:04:00-03:00",
+        "orgao_destinatario": "Ministério da Gestão e da Inovação em Serviços Públicos",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Resolução normativa de governança",
+        "detalhamento_solicitacao": "Peço a íntegra em cópia em PDF da resolução mais recente que define o regimento interno do conselho deliberativo do órgão. Solicito resposta em formato aberto ou texto simples para facilitar a leitura. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada."
+      }
+    },
+    {
+      "name": "reference-087",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-087",
+        "data_registro": "2026-11-16T18:14:00-03:00",
+        "orgao_destinatario": "Universidade Federal de Exemplo (UFEX)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Resolução normativa de governança",
+        "detalhamento_solicitacao": "Peço a íntegra em cópia em PDF da resolução mais recente que define o regimento interno do conselho deliberativo do órgão. A informação será utilizada para fins de acompanhamento acadêmico e controle social.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-088",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-088",
+        "data_registro": "2026-11-16T18:21:00-03:00",
+        "orgao_destinatario": "Universidade Federal do Litoral Fictício (UFLF)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Resolução normativa de governança",
+        "detalhamento_solicitacao": "Peço a íntegra em cópia em PDF da resolução mais recente que define o regimento interno do conselho deliberativo do órgão. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido. A informação será utilizada para fins de acompanhamento acadêmico e controle social.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-089",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-089",
+        "data_registro": "2026-11-16T18:28:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sul",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Tabela consolidada de atendimentos presenciais",
+        "detalhamento_solicitacao": "Peço tabela consolidada com o quantitativo mensal de atendimentos presenciais e remotos realizados pela unidade regional no semestre anterior. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-090",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-090",
+        "data_registro": "2026-11-16T18:35:00-03:00",
+        "orgao_destinatario": "Ministério dos Transportes",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Microdados de contratos e despesas públicas",
+        "detalhamento_solicitacao": "Solicito microdados completos de todas as notas fiscais, termos aditivos e empenhos executados nos anos de 2020 a 2024, em formato descompactado para conferência. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada."
+      }
+    },
+    {
+      "name": "reference-091",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-091",
+        "data_registro": "2026-11-16T18:41:00-03:00",
+        "orgao_destinatario": "Controladoria-Geral da União (CGU)",
+        "origem_solicitacao": "Telefone",
+        "forma_resposta": "Correspondência",
+        "resumo_solicitacao": "Cópia de edital de seleção pública",
+        "detalhamento_solicitacao": "Solicito acesso ao edital vigente de seleção simplificada e eventuais retificações disponibilizadas em publicação regular no sítio eletrônico oficial. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais. Solicito resposta em formato aberto ou texto simples para facilitar a leitura."
+      }
+    },
+    {
+      "name": "reference-092",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-092",
+        "data_registro": "2026-11-16T18:49:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sul",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tabela consolidada de atendimentos presenciais",
+        "detalhamento_solicitacao": "Peço tabela consolidada com o quantitativo mensal de atendimentos presenciais e remotos realizados pela unidade regional no semestre anterior. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-093",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-093",
+        "data_registro": "2026-11-16T18:55:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Nordeste",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Tempo médio de análise de requerimentos",
+        "detalhamento_solicitacao": "Solicito informação sobre o tempo médio de análise administrativa de requerimentos protocolados nos últimos 6 meses, agrupado por tipo de serviço.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-094",
+      "dataset": "reference",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-REF-094",
+        "data_registro": "2026-11-16T18:59:00-03:00",
+        "orgao_destinatario": "Comissão de Valores Mobiliários (CVM)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Fluxo de avaliação de novos protocolos regulatórios",
+        "detalhamento_solicitacao": "Solicito esclarecimentos sobre as fases administrativas adotadas na revisão de normas técnicas setoriais e o canal adequado para envio de contribuições.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-095",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-095",
+        "data_registro": "2026-11-16T19:08:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sudeste",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "Correspondência",
+        "resumo_solicitacao": "Estatísticas de agendamento de perícia médica",
+        "detalhamento_solicitacao": "Solicito as estatísticas consolidadas dos últimos 6 meses sobre o tempo médio de espera para agendamento de perícia médica nas agências de abrangência regional. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido. A informação será utilizada para fins de acompanhamento acadêmico e controle social."
+      }
+    },
+    {
+      "name": "reference-096",
+      "dataset": "reference",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-REF-096",
+        "data_registro": "2026-11-16T19:13:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Vigilância Sanitária (ANVISA)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Critérios de priorização de fiscalização ambiental",
+        "detalhamento_solicitacao": "Gostaria de compreender quais critérios técnicos orientam a programação anual de vistorias de campo e como demandas externas são enquadradas na fila."
+      }
+    },
+    {
+      "name": "reference-097",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-097",
+        "data_registro": "2026-11-16T19:24:00-03:00",
+        "orgao_destinatario": "Ministério da Educação",
+        "origem_solicitacao": "Telefone",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Consulta a documentos de transparência ativa",
+        "detalhamento_solicitacao": "Solicito indicação do endereço no portal da transparência onde constam as portarias de nomeação de comissão técnica publicadas no último trimestre. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada."
+      }
+    },
+    {
+      "name": "reference-098",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-098",
+        "data_registro": "2026-11-16T19:28:00-03:00",
+        "orgao_destinatario": "Ministério da Saúde",
+        "origem_solicitacao": "Telefone",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Compilação de relatórios de auditoria interna",
+        "detalhamento_solicitacao": "Requeiro a compilação integral dos relatórios de auditoria e tabelas orçamentárias de execução de convênios firmados no histórico completo dos últimos cinco exercícios."
+      }
+    },
+    {
+      "name": "reference-099",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-099",
+        "data_registro": "2026-11-16T19:35:00-03:00",
+        "orgao_destinatario": "Instituto Nacional do Seguro Social (INSS)",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Tempo médio de análise de requerimentos",
+        "detalhamento_solicitacao": "Solicito informação sobre o tempo médio de análise administrativa de requerimentos protocolados nos últimos 6 meses, agrupado por tipo de serviço. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada."
+      }
+    },
+    {
+      "name": "reference-100",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-100",
+        "data_registro": "2026-11-16T19:43:00-03:00",
+        "orgao_destinatario": "Ministério da Gestão e da Inovação em Serviços Públicos",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Cópia de edital de seleção pública",
+        "detalhamento_solicitacao": "Solicito acesso ao edital vigente de seleção simplificada e eventuais retificações disponibilizadas em publicação regular no sítio eletrônico oficial. Solicito resposta em formato aberto ou texto simples para facilitar a leitura. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-101",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-101",
+        "data_registro": "2026-11-16T19:48:00-03:00",
+        "orgao_destinatario": "Ministério da Saúde",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Compilação de relatórios de auditoria interna",
+        "detalhamento_solicitacao": "Requeiro a compilação integral dos relatórios de auditoria e tabelas orçamentárias de execução de convênios firmados no histórico completo dos últimos cinco exercícios. A informação será utilizada para fins de acompanhamento acadêmico e controle social. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada."
+      }
+    },
+    {
+      "name": "reference-102",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-102",
+        "data_registro": "2026-11-16T19:54:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Sudeste",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Estatísticas de agendamento de perícia médica",
+        "detalhamento_solicitacao": "Solicito as estatísticas consolidadas dos últimos 6 meses sobre o tempo médio de espera para agendamento de perícia médica nas agências de abrangência regional.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-103",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-103",
+        "data_registro": "2026-11-16T20:04:00-03:00",
+        "orgao_destinatario": "Controladoria-Geral da União (CGU)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Link público de portaria institucional",
+        "detalhamento_solicitacao": "Gostaria de obter o link público no portal da transparência referente à portaria que organiza o horário de atendimento presencial da unidade. Solicito resposta em formato aberto ou texto simples para facilitar a leitura.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-104",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-104",
+        "data_registro": "2026-11-16T20:08:00-03:00",
+        "orgao_destinatario": "Fundo Nacional de Desenvolvimento da Educação (FNDE)",
+        "origem_solicitacao": "Telefone",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Compilação de relatórios de auditoria interna",
+        "detalhamento_solicitacao": "Requeiro a compilação integral dos relatórios de auditoria e tabelas orçamentárias de execução de convênios firmados no histórico completo dos últimos cinco exercícios. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-105",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-105",
+        "data_registro": "2026-11-16T20:16:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Telecomunicações (ANATEL)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Calendário acadêmico vigente",
+        "detalhamento_solicitacao": "Solicito cópia em PDF do calendário acadêmico aprovado para o semestre letivo atual, indicando as datas de matrícula, recesso e encerramento de período. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais."
+      }
+    },
+    {
+      "name": "reference-106",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-106",
+        "data_registro": "2026-11-16T20:26:00-03:00",
+        "orgao_destinatario": "Ministério dos Transportes",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Tabelas orçamentárias e prestação de contas detalhada",
+        "detalhamento_solicitacao": "Peço a extração de tabelas orçamentárias detalhadas por rubrica, acompanhadas da compilação de relatórios de auditoria e justificativas técnicas de remanejamento. Solicito resposta em formato aberto ou texto simples para facilitar a leitura. Caso exista orientação já publicada em página institucional, o link direto atende ao pedido.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-107",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-107",
+        "data_registro": "2026-11-16T20:34:00-03:00",
+        "orgao_destinatario": "Universidade Federal do Litoral Fictício (UFLF)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Resolução normativa de governança",
+        "detalhamento_solicitacao": "Peço a íntegra em cópia em PDF da resolução mais recente que define o regimento interno do conselho deliberativo do órgão. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-108",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-108",
+        "data_registro": "2026-11-16T20:41:00-03:00",
+        "orgao_destinatario": "Ministério da Gestão e da Inovação em Serviços Públicos",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Link público de portaria institucional",
+        "detalhamento_solicitacao": "Gostaria de obter o link público no portal da transparência referente à portaria que organiza o horário de atendimento presencial da unidade.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-109",
+      "dataset": "reference",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-REF-109",
+        "data_registro": "2026-11-16T20:47:00-03:00",
+        "orgao_destinatario": "Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (INEP)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Procedimento de credenciamento de laboratórios externos",
+        "detalhamento_solicitacao": "Peço informações sobre os requisitos operacionais para credenciamento de laboratórios parceiros e os prazos usuais de avaliação documental.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-110",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-110",
+        "data_registro": "2026-11-16T20:50:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Telecomunicações (ANATEL)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Link público de portaria institucional",
+        "detalhamento_solicitacao": "Gostaria de obter o link público no portal da transparência referente à portaria que organiza o horário de atendimento presencial da unidade. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais."
+      }
+    },
+    {
+      "name": "reference-111",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-111",
+        "data_registro": "2026-11-16T21:02:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Telecomunicações (ANATEL)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Calendário acadêmico vigente",
+        "detalhamento_solicitacao": "Solicito cópia em PDF do calendário acadêmico aprovado para o semestre letivo atual, indicando as datas de matrícula, recesso e encerramento de período.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-112",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-112",
+        "data_registro": "2026-11-16T21:09:00-03:00",
+        "orgao_destinatario": "Universidade Federal do Litoral Fictício (UFLF)",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Resolução normativa de governança",
+        "detalhamento_solicitacao": "Peço a íntegra em cópia em PDF da resolução mais recente que define o regimento interno do conselho deliberativo do órgão.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-113",
+      "dataset": "reference",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-REF-113",
+        "data_registro": "2026-11-16T21:14:00-03:00",
+        "orgao_destinatario": "Agência Nacional de Aviação Civil (ANAC)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Fluxo de avaliação de novos protocolos regulatórios",
+        "detalhamento_solicitacao": "Solicito esclarecimentos sobre as fases administrativas adotadas na revisão de normas técnicas setoriais e o canal adequado para envio de contribuições. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais."
+      }
+    },
+    {
+      "name": "reference-114",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-114",
+        "data_registro": "2026-11-16T21:19:00-03:00",
+        "orgao_destinatario": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Consulta a documentos de transparência ativa",
+        "detalhamento_solicitacao": "Solicito indicação do endereço no portal da transparência onde constam as portarias de nomeação de comissão técnica publicadas no último trimestre. A informação será utilizada para fins de acompanhamento acadêmico e controle social. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-115",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-115",
+        "data_registro": "2026-11-16T21:25:00-03:00",
+        "orgao_destinatario": "Ministério da Saúde",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Compilação de relatórios de auditoria interna",
+        "detalhamento_solicitacao": "Requeiro a compilação integral dos relatórios de auditoria e tabelas orçamentárias de execução de convênios firmados no histórico completo dos últimos cinco exercícios. A informação será utilizada para fins de acompanhamento acadêmico e controle social. O recorte refere-se apenas ao exercício corrente, sem necessidade de dados pessoais.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-116",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-116",
+        "data_registro": "2026-11-16T21:37:00-03:00",
+        "orgao_destinatario": "INSS - Superintendência Regional Nordeste",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Fluxo operacional de atendimento ao segurado",
+        "detalhamento_solicitacao": "Gostaria de saber quais etapas compõem o fluxo interno de triagem de exigências documentais e o prazo médio observado pela gerência executiva regional. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada."
+      }
+    },
+    {
+      "name": "reference-117",
+      "dataset": "reference",
+      "kind": "modelo_remoto",
+      "expected_status": 200,
+      "expected_level": null,
+      "payload": {
+        "protocolo": "AV2-REF-117",
+        "data_registro": "2026-11-16T21:39:00-03:00",
+        "orgao_destinatario": "Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "Correspondência",
+        "resumo_solicitacao": "Procedimento de credenciamento de laboratórios externos",
+        "detalhamento_solicitacao": "Peço informações sobre os requisitos operacionais para credenciamento de laboratórios parceiros e os prazos usuais de avaliação documental. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-118",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "MEDIO",
+      "payload": {
+        "protocolo": "AV2-REF-118",
+        "data_registro": "2026-11-16T21:47:00-03:00",
+        "orgao_destinatario": "Instituto Nacional do Seguro Social (INSS)",
+        "origem_solicitacao": "Internet",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Estatísticas de agendamento de perícia médica",
+        "detalhamento_solicitacao": "Solicito as estatísticas consolidadas dos últimos 6 meses sobre o tempo médio de espera para agendamento de perícia médica nas agências de abrangência regional. A informação será utilizada para fins de acompanhamento acadêmico e controle social.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-119",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "ALTO",
+      "payload": {
+        "protocolo": "AV2-REF-119",
+        "data_registro": "2026-11-16T21:58:00-03:00",
+        "orgao_destinatario": "Ministério da Fazenda",
+        "origem_solicitacao": "Telefone",
+        "forma_resposta": "Sistema",
+        "resumo_solicitacao": "Microdados de contratos e despesas públicas",
+        "detalhamento_solicitacao": "Solicito microdados completos de todas as notas fiscais, termos aditivos e empenhos executados nos anos de 2020 a 2024, em formato descompactado para conferência.",
+        "prazo_atendimento": "2026-12-06"
+      }
+    },
+    {
+      "name": "reference-120",
+      "dataset": "reference",
+      "kind": "heuristica",
+      "expected_status": 200,
+      "expected_level": "BAIXO",
+      "payload": {
+        "protocolo": "AV2-REF-120",
+        "data_registro": "2026-11-16T22:03:00-03:00",
+        "orgao_destinatario": "Universidade Federal do Litoral Fictício (UFLF)",
+        "origem_solicitacao": "Presencial",
+        "forma_resposta": "E-mail",
+        "resumo_solicitacao": "Calendário acadêmico vigente",
+        "detalhamento_solicitacao": "Solicito cópia em PDF do calendário acadêmico aprovado para o semestre letivo atual, indicando as datas de matrícula, recesso e encerramento de período. Peço indicar a unidade responsável caso o tema seja tratado por área descentralizada."
+      }
+    }
+  ]
+}

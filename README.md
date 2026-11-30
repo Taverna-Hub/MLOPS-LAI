@@ -119,6 +119,23 @@ Em outro terminal, use `tail -f logs/requests.jsonl` (Bash) ou `Get-Content logs
 
 O [guia de monitoramento](monitoring/README.md) contém o roteiro completo, as 19 métricas, os cálculos de histogramas/boxplots/taxas, a política de retenção e os comandos de análise. A [planilha do log](monitoring/examples/monitoramento.xlsx), a [planilha do `/metrics`](monitoring/examples/analise_metrics.xlsx) e os snapshots de uma rodada real estão versionados. A [checagem final da atividade](monitoring/VALIDACAO.md) relaciona os requisitos às evidências.
 
+### Monitoramento estatístico, Drift (KS/PSI) e Dashboard Streamlit (AV2)
+
+A análise completa de percentis (`p90`, `p95`, `p99`), Boxplot/Violino e drift entre os conjuntos de referência e produção (120 + 120 pedidos válidos) está documentada em [`docs/RELATORIO_AV2.md`](docs/RELATORIO_AV2.md), com resultados versionados em `monitoring/av2_results/`.
+
+Para abrir o **Dashboard interativo em Streamlit** via Docker (`http://localhost:8501`):
+
+```bash
+docker compose up --build -d sic-lai-dashboard
+```
+
+Para reexecutar a coleta e os cálculos estatísticos (`KS` em `detalhamento_chars` e `PSI` em `nivel_risco`):
+
+```bash
+docker compose exec -T sic-lai-service /app/.venv/bin/python -m monitoring.run_av2_experiment --remote-delay 1.5
+docker compose exec -T sic-lai-dashboard /app/.venv/bin/python -m monitoring.stats_av2 --sla-ms 400
+```
+
 ## Configuração e desenvolvimento
 
 | Variável | Padrão | Finalidade |

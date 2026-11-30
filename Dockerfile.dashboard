@@ -1,0 +1,24 @@
+# Dashboard interativo (Streamlit) e ambiente analítico da AV2.
+FROM python:3.11-slim
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    UV_COMPILE_BYTECODE=1
+
+WORKDIR /app
+
+RUN apt-get update && apt-get install -y --no-install-recommends curl \
+    && rm -rf /var/lib/apt/lists/* \
+    && pip install --no-cache-dir uv
+
+COPY pyproject.toml uv.lock ./
+RUN uv sync --frozen --no-dev --extra analytics
+
+COPY src/ ./src/
+COPY monitoring/ ./monitoring/
+COPY docs/ ./docs/
+COPY README.md LICENSE ./
+
+EXPOSE 8501
+
+ENTRYPOINT ["/app/.venv/bin/streamlit", "run", "monitoring/dashboard.py", "--server.address=0.0.0.0", "--server.port=8501", "--server.headless=true"]

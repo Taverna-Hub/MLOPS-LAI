@@ -21,6 +21,13 @@ dependencies = [
 dev = [
     "ruff>=0.3.0",
 ]
+analytics = [
+    "scipy>=1.14.0",
+    "pandas>=2.2.0",
+    "plotly>=5.24.0",
+    "matplotlib>=3.9.0",
+    "streamlit>=1.40.0",
+]
 
 [build-system]
 requires = ["hatchling"]
